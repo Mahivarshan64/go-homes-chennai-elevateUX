@@ -3,162 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="About Go Homes Interior &amp; Construction — a Chennai-based luxury interior design and construction studio built on craft, precision, and vision." />
-    <title>About Us | Go Homes Interior &amp; Construction</title>
+    <meta name="description" content="Learn about TempleBliss Properties. Founded by Mr. Gokul Prasad, we are Coimbatore's most transparent and community-driven real estate agency." />
+    <title>About Us | TempleBliss Properties</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>" />
 
-    <!-- TODO: Replace https://gohomeschennai.com with your actual domain -->
+    <!-- Open Graph / sharing tags -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://gohomeschennai.com/about.html" />
-    <meta property="og:site_name" content="Go Homes Interior &amp; Construction" />
-    <meta property="og:title" content="About Us | Go Homes Interior &amp; Construction" />
-    <meta property="og:description" content="A Chennai-based luxury interior design and construction studio built on craft, precision, and vision. Led by Syed Ayub." />
-    <meta property="og:image" content="https://gohomeschennai.com/assets/gc-1.jpg" />
+    <meta property="og:url" content="https://templeblissproperties.com/about.html" />
+    <meta property="og:site_name" content="TempleBliss Properties" />
+    <meta property="og:title" content="About Us | TempleBliss Properties" />
+    <meta property="og:description" content="Coimbatore's most transparent real estate company. Built on trust and buyer education." />
+    <meta property="og:image" content="assets/premium_villa.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="About Us | Go Homes Interior &amp; Construction" />
-    <meta name="twitter:description" content="A Chennai-based luxury interior design and construction studio built on craft, precision, and vision." />
-    <meta name="twitter:image" content="https://gohomeschennai.com/assets/gc-1.jpg" />
-
-    <!-- TODO: Replace G-XXXXXXXXXX with your GA4 Measurement ID -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-XXXXXXXXXX');
-    </script>
+    <meta name="twitter:title" content="About Us | TempleBliss Properties" />
+    <meta name="twitter:description" content="Coimbatore's most transparent real estate company. Built on trust and buyer education." />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="assets/style.css" />
-    <style>
-      /* ── Page Hero ── */
-      .page-hero {
-        padding-top: 160px; padding-bottom: 100px; padding-left: 5%; padding-right: 5%;
-        border-bottom: 1px solid var(--border); position: relative; overflow: hidden;
-      }
-      .page-hero__inner { max-width: 1100px; margin: 0 auto; }
-      .page-hero__label {
-        font-family: "Inter", sans-serif; font-size: 10px; color: var(--gold);
-        letter-spacing: 0.4em; text-transform: uppercase; margin-bottom: 20px;
-      }
-      .page-hero__headline {
-        font-family: "Cormorant Garamond", serif; font-size: clamp(48px, 6.5vw, 72px);
-        font-weight: 300; color: var(--text); line-height: 1.0; letter-spacing: -1px; max-width: 700px;
-      }
-      .page-hero__headline em { font-style: italic; color: var(--gold); }
-      .page-hero__watermark {
-        position: absolute; right: 3%; bottom: -10px;
-        font-family: "Cormorant Garamond", serif; font-size: 180px; font-weight: 400;
-        background: linear-gradient(135deg, var(--gold), var(--rose));
-        -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-        opacity: 0.05; user-select: none; pointer-events: none; line-height: 1;
-      }
-      @media (max-width: 768px) { .page-hero__headline { font-size: 44px; } .page-hero__watermark { display: none; } }
-
-      /* ── Story Section ── */
-      .story { padding: 120px 5%; }
-      .story__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: center; max-width: 1100px; margin: 0 auto; }
-      .story__label { font-family: "Inter", sans-serif; font-size: 10px; color: var(--gold); letter-spacing: 0.3em; text-transform: uppercase; margin-bottom: 16px; }
-      .story__headline { font-family: "Cormorant Garamond", serif; font-size: clamp(32px, 4vw, 48px); font-weight: 400; color: var(--text); line-height: 1.15; margin-bottom: 24px; }
-      .story__accent { width: 40px; height: 2px; background: linear-gradient(90deg, var(--gold), var(--rose)); margin-bottom: 24px; }
-      .story__body { font-family: "Inter", sans-serif; font-size: 15px; font-weight: 300; color: var(--text-muted); line-height: 1.85; }
-      .story__body + .story__body { margin-top: 18px; }
-      .story__image-wrap { position: relative; }
-      .story__image { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; filter: brightness(0.9); }
-      .story__image-badge {
-        position: absolute; bottom: -20px; left: -20px;
-        background: var(--bg-card); border: 1px solid var(--border); padding: 20px 28px;
-      }
-      .story__image-badge-num {
-        font-family: "Cormorant Garamond", serif; font-size: 40px; font-weight: 400;
-        background: linear-gradient(135deg, var(--gold), var(--rose));
-        -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1;
-      }
-      .story__image-badge-label { font-family: "Inter", sans-serif; font-size: 10px; color: var(--text-muted); letter-spacing: 0.2em; text-transform: uppercase; margin-top: 4px; }
-      @media (max-width: 768px) {
-        .story { padding: 80px 6%; }
-        .story__grid { grid-template-columns: 1fr; gap: 48px; }
-        .story__headline { font-size: 32px; }
-        .story__image-badge { bottom: 12px; left: 12px; }
-      }
-
-      /* ── Values ── */
-      .values { padding: 120px 5%; background: var(--bg-alt); border-top: 1px solid var(--border); }
-      .values__header { max-width: 1100px; margin: 0 auto 60px; }
-      .values__label { font-family: "Inter", sans-serif; font-size: 10px; color: var(--gold); letter-spacing: 0.3em; text-transform: uppercase; margin-bottom: 16px; }
-      .values__headline { font-family: "Cormorant Garamond", serif; font-size: clamp(36px, 5vw, 56px); font-weight: 400; color: var(--text); line-height: 1.05; }
-      .values__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 1100px; margin: 0 auto; }
-      .value-card {
-        background: var(--bg-card); border: 1px solid var(--border);
-        border-top: 2px solid transparent;
-        border-image: linear-gradient(90deg, var(--gold), var(--rose)) 1;
-        padding: 40px; transition: background 0.4s ease, box-shadow 0.4s ease;
-      }
-      .value-card:hover { background: #1A1A1A; box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4); }
-      .value-card__icon { font-family: "Cormorant Garamond", serif; font-size: 44px; font-weight: 300; background: linear-gradient(135deg, var(--gold), var(--rose)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1; margin-bottom: 20px; }
-      .value-card__title { font-family: "Cormorant Garamond", serif; font-size: 26px; font-weight: 400; color: var(--text); margin-bottom: 14px; }
-      .value-card__body { font-family: "Inter", sans-serif; font-size: 14px; font-weight: 300; color: var(--text-muted); line-height: 1.7; }
-      @media (max-width: 768px) {
-        .values { padding: 80px 6%; }
-        .values__grid { grid-template-columns: 1fr; }
-        .values__headline { font-size: 36px; }
-      }
-
-      /* ── Team ── */
-      .team { padding: 120px 5%; border-top: 1px solid var(--border); }
-      .team__header { max-width: 1100px; margin: 0 auto 60px; }
-      .team__label { font-family: "Inter", sans-serif; font-size: 10px; color: var(--gold); letter-spacing: 0.3em; text-transform: uppercase; margin-bottom: 16px; }
-      .team__headline { font-family: "Cormorant Garamond", serif; font-size: clamp(36px, 5vw, 56px); font-weight: 400; color: var(--text); line-height: 1.05; }
-      .team__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; max-width: 1100px; margin: 0 auto; }
-      .team-card { text-align: center; }
-      .team-card__avatar {
-        width: 120px; height: 120px; border-radius: 50%; margin: 0 auto 20px;
-        background: linear-gradient(135deg, var(--gold), var(--rose));
-        display: flex; align-items: center; justify-content: center;
-        font-family: "Cormorant Garamond", serif; font-size: 48px; font-weight: 400; color: #fff;
-      }
-      .team-card__name { font-family: "Cormorant Garamond", serif; font-size: 26px; font-weight: 400; color: var(--text); }
-      .team-card__role { font-family: "Inter", sans-serif; font-size: 11px; color: var(--gold); letter-spacing: 0.2em; text-transform: uppercase; margin-top: 6px; }
-      .team-card__bio { font-family: "Inter", sans-serif; font-size: 13px; font-weight: 300; color: var(--text-muted); line-height: 1.7; margin-top: 14px; }
-      @media (max-width: 768px) {
-        .team { padding: 80px 6%; }
-        .team__grid { grid-template-columns: 1fr; max-width: 400px; }
-        .team__headline { font-size: 36px; }
-      }
-
-      /* ── Stats Bar ── */
-      .stats { background: var(--bg-alt); padding: 60px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-      .stats__inner { display: flex; align-items: center; justify-content: center; max-width: 900px; margin: 0 auto; padding: 0 5%; }
-      .stats__item { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 10px; }
-      .stats__number { font-family: "Cormorant Garamond", serif; font-size: clamp(36px, 4vw, 52px); font-weight: 400; color: var(--gold); line-height: 1; }
-      .stats__label { font-family: "Inter", sans-serif; font-size: 11px; color: var(--text-muted); letter-spacing: 0.2em; text-transform: uppercase; }
-      .stats__divider { width: 1px; height: 56px; background: linear-gradient(180deg, var(--gold), var(--rose)); opacity: 0.45; flex-shrink: 0; margin: 0 40px; }
-      @media (max-width: 768px) {
-        .stats__inner { flex-direction: column; gap: 40px; }
-        .stats__divider { width: 40px; height: 1px; margin: 0; }
-      }
-
-      /* ── CTA Band ── */
-      .cta-band { padding: 100px 5%; text-align: center; border-top: 1px solid var(--border); }
-      .cta-band__headline { font-family: "Cormorant Garamond", serif; font-size: clamp(36px, 5vw, 56px); font-weight: 400; color: var(--text); margin-bottom: 16px; line-height: 1.05; }
-      .cta-band__sub { font-family: "Inter", sans-serif; font-size: 15px; color: var(--text-muted); margin-bottom: 40px; }
-      .cta-band__buttons { display: flex; gap: 16px; justify-content: center; }
-      @media (max-width: 768px) {
-        .cta-band__headline { font-size: 34px; }
-        .cta-band__buttons { flex-direction: column; align-items: center; }
-      }
-
-      /* ── Content layer ── */
-      .page-hero, .story, .values, .team, .stats, .cta-band, .footer {
-        position: relative;
-        z-index: 1;
-      }
-    </style>
   </head>
   <body>
     <div class="page-overlay" aria-hidden="true"></div>
@@ -172,177 +34,312 @@
       <div class="gradient-bg__blob gradient-bg__blob--6"></div>
     </div>
 
+    <!-- Navigation Bar -->
     <nav class="nav" id="nav">
-      <a href="index.html" class="nav__brand" aria-label="Go Homes Interior &amp; Construction">
-        <img src="assets/gc-interior.png" alt="Go Homes Interior &amp; Construction" class="nav__logo-img" />
+      <a href="index.html" class="nav__brand" aria-label="TempleBliss Properties — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0.5" y="0.5" width="39" height="39" rx="11" fill="#21402F"/>
+            <rect x="9" y="27" width="22" height="3.4" rx="1.2" fill="#F4F0E7"/>
+            <rect x="11" y="22.4" width="18" height="3.2" rx="1.2" fill="#F4F0E7"/>
+            <rect x="13" y="18" width="14" height="3.1" rx="1.1" fill="#F4F0E7"/>
+            <rect x="15" y="13.7" width="10" height="3" rx="1" fill="#F4F0E7"/>
+            <path d="M20 7.2 L25 13.4 L15 13.4 Z" fill="#F4F0E7"/>
+            <circle cx="20" cy="6" r="1.7" fill="#C2613C"/>
+            <rect x="18" y="27" width="4" height="3.4" rx="1" fill="#21402F"/>
+          </svg>
+        </span>
+        <span class="brand-word">
+          <span class="nav__brand-title">TempleBliss</span>
+          <span class="nav__brand-sub">Properties</span>
+        </span>
       </a>
       <div class="nav__pill">
         <a href="index.html" class="nav__link">Home</a>
+        <a href="properties.html" class="nav__link">Properties</a>
+        <a href="index.html#areas" class="nav__link">Areas</a>
         <a href="about.html" class="nav__link active">About</a>
-        <a href="index.html#services" class="nav__link">Services</a>
-        <a href="index.html#portfolio" class="nav__link">Portfolio</a>
+        <a href="index.html#education" class="nav__link">Education</a>
         <a href="contact.html" class="nav__link">Contact</a>
       </div>
+      <button class="btn btn--primary nav__cta-btn" onclick="location.href='tel:+917904429297'">Call Now</button>
       <button class="nav__hamburger" id="navHamburger" aria-label="Open menu">&#9776;</button>
     </nav>
 
+    <!-- Mobile Navigation Drawer -->
     <div class="nav__mobile-menu" id="navMobileMenu" role="dialog" aria-modal="true" aria-label="Site navigation">
       <button class="nav__mobile-close" id="navMobileClose" aria-label="Close menu">&#10005;</button>
       <a href="index.html" class="nav__mobile-link">Home</a>
+      <a href="properties.html" class="nav__mobile-link">Properties</a>
+      <a href="index.html#areas" class="nav__mobile-link">Areas</a>
       <a href="about.html" class="nav__mobile-link active">About</a>
-      <a href="index.html#services" class="nav__mobile-link">Services</a>
-      <a href="index.html#portfolio" class="nav__mobile-link">Portfolio</a>
+      <a href="index.html#education" class="nav__mobile-link">Education</a>
       <a href="contact.html" class="nav__mobile-link">Contact</a>
-      <span class="nav__mobile-tagline">Go Homes &middot; Chennai</span>
+      <a href="tel:+917904429297" class="nav__mobile-cta">Call Now</a>
+      <span class="nav__mobile-tagline">TempleBliss &middot; Coimbatore</span>
     </div>
 
     <!-- Page Hero -->
     <section class="page-hero">
-      <div class="page-hero__inner">
-        <p class="page-hero__label">Our Story</p>
+      <div class="container page-hero__inner">
+        <p class="page-hero__label">Our Mission</p>
         <h1 class="page-hero__headline">
-          Built on Craft.<br>
-          Driven by <em>Vision.</em>
+          Transparent Real Estate.<br>
+          Coimbatore's Trusted <em>Partner.</em>
         </h1>
       </div>
       <span class="page-hero__watermark" aria-hidden="true">ABOUT</span>
     </section>
 
-    <!-- Story -->
-    <section class="story">
-      <div class="story__grid">
+    <!-- Story Section -->
+    <section class="section-padding bg-cream">
+      <div class="container grid-2">
         <div class="reveal">
-          <p class="story__label">Who We Are</p>
-          <h2 class="story__headline">More Than an Interior Studio.</h2>
-          <div class="story__accent"></div>
-          <p class="story__body">
-            Go Homes Interior &amp; Construction was founded on a single belief — that
-            the spaces people inhabit should tell their story. Based in Chennai, we bring
-            together architecture, craft, and precision to create environments that
-            are both beautiful and deeply functional.
+          <p class="section-label">Our Journey</p>
+          <h2 class="section-headline">The Story Behind TempleBliss Properties</h2>
+          <div class="divider-accent left"></div>
+          <p class="story-block__body" style="text-align: left;">
+            Founded by Mr. Gokul Prasad, TempleBliss Properties was created to answer a fundamental issue in the Coimbatore real estate market: the lack of transparency and trust. We believe that buying a property should be a simple, rewarding experience—free from hidden margins, fake photos, and scam agreements.
           </p>
-          <p class="story__body" style="margin-top:18px;">
-            Led by Mr. Syed Ayub, our team works closely with every client from the
-            first consultation through to handover. We don't treat projects as
-            transactions — we treat them as collaborations.
+          <p class="story-block__body" style="text-align: left; margin-top: 18px;">
+            By building an active community of property buyers in Coimbatore, Mr. Gokul Prasad has brought buyer awareness to the forefront. We verify every plot, agricultural land parcel, and residential villa in detail, publishing comprehensive property documents and verified photos so you see the truth before you invest.
           </p>
         </div>
-        <div class="reveal reveal-delay-1">
-          <div class="story__image-wrap">
-            <img
-              src="assets/gc-1.jpg"
-              alt="Go Homes Interior Studio"
-              class="story__image"
-              loading="lazy"
-            />
-            <div class="story__image-badge">
-              <div class="story__image-badge-num">110+</div>
-              <div class="story__image-badge-label">Projects Completed</div>
+        <div class="reveal reveal-delay-1 hero-split__media">
+          <div class="image-overlap-decor">
+            <img src="assets/gated_community_interior.png" alt="TempleBliss Gated Community Interior" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar">
+      <div class="container">
+        <div class="stats-bar__card reveal">
+          <div class="stats-bar__grid">
+            <div class="stats-bar__item">
+              <span class="stats-bar__number">500+</span>
+              <span class="stats-bar__label">Happy Families</span>
+            </div>
+            <div class="stats-bar__divider" aria-hidden="true"></div>
+            <div class="stats-bar__item">
+              <span class="stats-bar__number">189+</span>
+              <span class="stats-bar__label">Properties Showcased</span>
+            </div>
+            <div class="stats-bar__divider" aria-hidden="true"></div>
+            <div class="stats-bar__item">
+              <span class="stats-bar__number">100%</span>
+              <span class="stats-bar__label">Transparent Process</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Stats -->
-    <section class="stats">
-      <div class="stats__inner">
-        <div class="stats__item reveal">
-          <span class="stats__number">38,000+</span>
-          <span class="stats__label">Followers on Instagram</span>
-        </div>
-        <div class="stats__divider" aria-hidden="true"></div>
-        <div class="stats__item reveal reveal-delay-1">
-          <span class="stats__number">110+</span>
-          <span class="stats__label">Projects Showcased</span>
-        </div>
-        <div class="stats__divider" aria-hidden="true"></div>
-        <div class="stats__item reveal reveal-delay-2">
-          <span class="stats__number">5.0 ★</span>
-          <span class="stats__label">Google Rating</span>
-        </div>
+    <!-- Values Section -->
+    <section class="section-padding bg-white">
+      <div class="container reveal" style="margin-bottom: 60px;">
+        <p class="section-label">Our Core Values</p>
+        <h2 class="section-headline">How We Do Business</h2>
       </div>
-    </section>
-
-    <!-- Values -->
-    <section class="values">
-      <div class="values__header reveal">
-        <p class="values__label">What Drives Us</p>
-        <h2 class="values__headline">Our Core Values</h2>
-      </div>
-      <div class="values__grid">
+      <div class="container grid-3">
         <div class="value-card reveal">
-          <div class="value-card__icon">I</div>
-          <h3 class="value-card__title">Integrity in Every Detail</h3>
-          <p class="value-card__body">We honour commitments. Every material choice, every timeline, every budget conversation — handled with complete transparency.</p>
+          <div class="value-card__icon">🤝</div>
+          <h3 class="value-card__title">Absolute Transparency</h3>
+          <p class="value-card__body">We publish exact coordinates, clear pricing with zero hidden charges, and actual property documents so you make informed decisions.</p>
         </div>
         <div class="value-card reveal reveal-delay-1">
-          <div class="value-card__icon">C</div>
-          <h3 class="value-card__title">Client-First Design</h3>
-          <p class="value-card__body">Your lifestyle, preferences, and vision are the brief. We listen before we sketch, and we deliver before we celebrate.</p>
+          <div class="value-card__icon">🎓</div>
+          <h3 class="value-card__title">Consumer Education</h3>
+          <p class="value-card__body">We don't just sell; we educate. We provide guidelines, legal checklists, and tips to protect buyers from typical real estate fraud.</p>
         </div>
         <div class="value-card reveal reveal-delay-2">
-          <div class="value-card__icon">E</div>
-          <h3 class="value-card__title">Excellence in Execution</h3>
-          <p class="value-card__body">Great design means nothing without flawless execution. Our site team is held to the same standards as our design studio.</p>
+          <div class="value-card__icon">📸</div>
+          <h3 class="value-card__title">Verified Details</h3>
+          <p class="value-card__body">We compile realistic, detailed photo sets and legal documentation for every home, commercial site, and agricultural land, letting you inspect from anywhere.</p>
         </div>
       </div>
     </section>
 
-    <!-- Team -->
-    <section class="team">
-      <div class="team__header reveal">
-        <p class="team__label">The People Behind the Work</p>
-        <h2 class="team__headline">Meet the Studio</h2>
+    <!-- Project Gallery Section -->
+    <section class="section-padding bg-cream" style="border-top: 1px solid var(--border);">
+      <div class="container reveal" style="margin-bottom: 60px;">
+        <p class="section-label">Our Projects</p>
+        <h2 class="section-headline">Verified Coimbatore Gated Communities</h2>
+        <p class="section-sub">Actual site photos and verified properties currently in our network</p>
       </div>
-      <div class="team__grid">
-        <div class="team-card reveal">
-          <div class="team-card__avatar">S</div>
-          <div class="team-card__name">Syed Ayub</div>
-          <div class="team-card__role">Founder &amp; Lead Designer</div>
-          <p class="team-card__bio">Visionary behind every project, Syed brings a rare blend of aesthetic sensibility and construction expertise to each space.</p>
+      <div class="container project-gallery">
+        <!-- Item 1 -->
+        <div class="project-gallery__item reveal">
+          <div class="project-gallery__media">
+            <img src="assets/gc-1.jpg" alt="TempleBliss Coimbatore Gated Community Area 1" class="project-gallery__img" loading="lazy" />
+          </div>
+          <div class="project-gallery__content">
+            <h3 class="project-gallery__title">East Avenue Layout</h3>
+            <p class="project-gallery__desc">Modern villa developments with DTCP layout approvals and broad internal roads.</p>
+          </div>
         </div>
-        <div class="team-card reveal reveal-delay-1">
-          <div class="team-card__avatar">D</div>
-          <div class="team-card__name">Design Team</div>
-          <div class="team-card__role">Interior &amp; Space Planners</div>
-          <p class="team-card__bio">Our design team translates client briefs into 3D walkthroughs and detailed execution drawings with precision.</p>
+        
+        <!-- Item 2 -->
+        <div class="project-gallery__item reveal reveal-delay-1">
+          <div class="project-gallery__media">
+            <img src="assets/gc-2.jpg" alt="TempleBliss Coimbatore Gated Community Area 2" class="project-gallery__img" loading="lazy" />
+          </div>
+          <div class="project-gallery__content">
+            <h3 class="project-gallery__title">Green Meadows Phase I</h3>
+            <p class="project-gallery__desc">Premium residential plots ready for building custom family villas in Ganapathy.</p>
+          </div>
         </div>
-        <div class="team-card reveal reveal-delay-2">
-          <div class="team-card__avatar">S</div>
-          <div class="team-card__name">Site Team</div>
-          <div class="team-card__role">Execution &amp; Construction</div>
-          <p class="team-card__bio">Skilled craftsmen and project managers who ensure the vision becomes reality — on time and on budget.</p>
+
+        <!-- Item 3 -->
+        <div class="project-gallery__item reveal reveal-delay-2">
+          <div class="project-gallery__media">
+            <img src="assets/gc-3.jpg" alt="TempleBliss Coimbatore Gated Community Area 3" class="project-gallery__img" loading="lazy" />
+          </div>
+          <div class="project-gallery__content">
+            <h3 class="project-gallery__title">Hill View Residences</h3>
+            <p class="project-gallery__desc">Upcoming premium villa layouts overlooking the Western Ghats near Jothipuram.</p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="project-gallery__item reveal">
+          <div class="project-gallery__media">
+            <img src="assets/gc-4.jpg" alt="TempleBliss Coimbatore Gated Community Area 4" class="project-gallery__img" loading="lazy" />
+          </div>
+          <div class="project-gallery__content">
+            <h3 class="project-gallery__title">Silver Springs Layout</h3>
+            <p class="project-gallery__desc">Fully secured community plots equipped with direct water lines and street lighting.</p>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="project-gallery__item reveal reveal-delay-1">
+          <div class="project-gallery__media">
+            <img src="assets/gc-5.jpg" alt="TempleBliss Coimbatore Gated Community Area 5" class="project-gallery__img" loading="lazy" />
+          </div>
+          <div class="project-gallery__content">
+            <h3 class="project-gallery__title">Royal Gated Enclave</h3>
+            <p class="project-gallery__desc">Completed custom luxury 3BHK villas occupied by happy families in Coimbatore.</p>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="project-gallery__item reveal reveal-delay-2">
+          <div class="project-gallery__media">
+            <img src="assets/gc-6.jpg" alt="TempleBliss Coimbatore Gated Community Area 6" class="project-gallery__img" loading="lazy" />
+          </div>
+          <div class="project-gallery__content">
+            <h3 class="project-gallery__title">Prime Commercial Zone</h3>
+            <p class="project-gallery__desc">Gated multi-purpose commercial spaces close to main highways in Coimbatore.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- CTA Band -->
-    <section class="cta-band">
-      <h2 class="cta-band__headline reveal">Ready to Work Together?</h2>
-      <p class="cta-band__sub reveal">Tell us about your space. We'll tell you what's possible.</p>
-      <div class="cta-band__buttons reveal">
-        <a href="contact.html" class="btn btn--primary">Start Your Project</a>
-        <a href="index.html#portfolio" class="btn btn--secondary">View Our Work</a>
+    <!-- Leadership Section -->
+    <section class="section-padding bg-white" style="border-top: 1px solid var(--border);">
+      <div class="container grid-2 leader-grid">
+        <!-- Left Column: Founder Photo -->
+        <div class="reveal">
+          <div class="image-overlap-decor leader-avatar-wrap">
+            <img src="assets/gokul_prasad.png" alt="Mr. Gokul Prasad - Founder of TempleBliss Properties" />
+          </div>
+        </div>
+        
+        <!-- Right Column: Founder Letter & Actions -->
+        <div class="reveal reveal-delay-1 leader-content">
+          <p class="section-label" style="margin-bottom: 12px;">Leadership</p>
+          <h2 class="section-headline" style="margin-bottom: 20px;">Direct Guidance from our Founder</h2>
+          <h3 style="font-family: var(--font-serif); font-size: 28px; font-weight: 500; color: var(--text); margin-bottom: 4px;">Mr. Gokul Prasad</h3>
+          <p style="font-family: var(--font-sans); font-size: 11px; color: var(--rose); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 24px; font-weight: 600;">Owner &amp; Founder</p>
+          
+          <div class="leader-letter">
+            <p>
+              Welcome to TempleBliss Properties. Over the last few years, the real estate market in Coimbatore has grown rapidly, bringing countless opportunities for families to find their dream homes. However, this growth has also led to a rise in untrustworthy brokers, hidden costs, and documents that fail legal audits.
+            </p>
+            <p>
+              I founded TempleBliss Properties with a singular, unwavering mission: to provide a completely transparent, verified, and scam-proof buying experience. We believe that trust is earned through detailed documentation, not high-pressure sales pitches. That is why I personally review the ownership history, parent deeds, and revenue records of every single villa, layout plot, and farm land we represent.
+            </p>
+            <p>
+              When you browse our listings, you are looking at actual site photography and properties that have passed our strict legal checklist. We provide you with the exact survey numbers, Patta status, and computerized Encumbrance Certificates so you can proceed with confidence.
+            </p>
+            <p class="leader-quote">
+              "Real estate isn't just about selling brick and land; it's about protecting your hard-earned savings and securing a home for your family. I invite you to call me directly to discuss your requirements, check documentation, or schedule a direct property visit."
+            </p>
+          </div>
+          
+          <div class="leader-actions">
+            <a href="tel:+917904429297" class="btn btn--primary">Call Gokul Prasad</a>
+            <a href="contact.html" class="btn btn--secondary">Request Title Files</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding cta-band">
+      <div class="container">
+        <h2 class="cta-band__headline reveal">Ready to Find Your Space?</h2>
+        <p class="cta-band__sub center reveal" style="margin-bottom: 40px;">Browse our verified Coimbatore listings or call us directly.</p>
+        <div class="reveal" style="display:flex; gap:20px; justify-content:center; align-items:center; flex-wrap:wrap;">
+          <a href="properties.html" class="btn btn--primary">Browse Properties</a>
+          <a href="contact.html" class="btn btn--secondary">Send Enquiry</a>
+        </div>
       </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-      <div class="footer__main">
+      <div class="container footer__grid">
         <div>
-          <div class="footer__brand-name">GO HOMES</div>
-          <div class="footer__brand-sub">Interior &amp; Construction</div>
-          <p class="footer__tagline">Spaces that speak for you.</p>
+          <a href="index.html" class="footer__brand" aria-label="TempleBliss Properties — home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0.5" y="0.5" width="39" height="39" rx="11" fill="#21402F"/>
+                <rect x="9" y="27" width="22" height="3.4" rx="1.2" fill="#F4F0E7"/>
+                <rect x="11" y="22.4" width="18" height="3.2" rx="1.2" fill="#F4F0E7"/>
+                <rect x="13" y="18" width="14" height="3.1" rx="1.1" fill="#F4F0E7"/>
+                <rect x="15" y="13.7" width="10" height="3" rx="1" fill="#F4F0E7"/>
+                <path d="M20 7.2 L25 13.4 L15 13.4 Z" fill="#F4F0E7"/>
+                <circle cx="20" cy="6" r="1.7" fill="#C2613C"/>
+                <rect x="18" y="27" width="4" height="3.4" rx="1" fill="#21402F"/>
+              </svg>
+            </span>
+            <span class="brand-word">
+              <span class="footer__brand-title">TempleBliss</span>
+              <span class="footer__brand-sub">Properties</span>
+            </span>
+          </a>
+          <p class="footer__tagline">Real estate made simple. Transparent. Scam-proof.</p>
         </div>
-        <div class="footer__center">Chennai, Tamil Nadu, India</div>
-        <div class="footer__social">
-          <a href="https://instagram.com/go_homes_designer" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Instagram">IG</a>
-          <a href="https://wa.me/919360958882" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="WhatsApp">WA</a>
+        <div>
+          <h4 class="footer__title">Quick Links</h4>
+          <ul class="footer__links">
+            <li class="footer__link"><a href="properties.html">Properties</a></li>
+            <li class="footer__link"><a href="index.html#areas">Areas We Serve</a></li>
+            <li class="footer__link"><a href="index.html#education">Consumer Education</a></li>
+            <li class="footer__link"><a href="about.html">About us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Contact Info</h4>
+          <p class="footer__info" style="margin-bottom: 12px;">
+            Phone: <a href="tel:+917904429297">+91 79044 29297</a><br>
+            Email: <a href="mailto:contact@templeblissproperties.com">contact@templeblissproperties.com</a>
+          </p>
+          <p class="footer__info">
+            Coimbatore, Tamil Nadu<br>
+            Available Mon-Sun, 9 AM - 7 PM
+          </p>
+          <div class="footer__social-wrap">
+            <a href="https://instagram.com/templebliss_properties" target="_blank" rel="noopener noreferrer" class="footer__social-btn">Instagram @templebliss_properties</a>
+          </div>
         </div>
       </div>
       <div class="footer__bottom">
-        <p class="footer__copy">&copy; 2026 Go Homes Interior &amp; Construction. Website by ElevateUX.</p>
+        <p class="footer__copy">&copy; 2026 TempleBliss Properties. Rebranded by ElevateUX. All rights reserved.</p>
       </div>
     </footer>
 

@@ -3,871 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Premium residential and commercial interior design in Chennai. Contact Go Homes for a consultation." />
-    <title>Go Homes Interior &amp; Construction | Chennai</title>
+    <meta name="description" content="TempleBliss Properties - Coimbatore's most trusted real estate company. Simple, transparent, and scam-proof listings with detailed documentation." />
+    <title>TempleBliss Properties | Real Estate Coimbatore</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>" />
 
-    <!-- TODO: Replace https://gohomeschennai.com with your actual domain -->
+    <!-- Open Graph tags for social sharing -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://gohomeschennai.com/" />
-    <meta property="og:site_name" content="Go Homes Interior &amp; Construction" />
-    <meta property="og:title" content="Go Homes Interior &amp; Construction | Chennai" />
-    <meta property="og:description" content="Premium residential and commercial interior design in Chennai. Contact Go Homes for a consultation." />
-    <meta property="og:image" content="https://gohomeschennai.com/assets/gc-1.jpg" />
+    <meta property="og:url" content="https://templeblissproperties.com/" />
+    <meta property="og:site_name" content="TempleBliss Properties" />
+    <meta property="og:title" content="TempleBliss Properties | Real Estate Coimbatore" />
+    <meta property="og:description" content="Simple, transparent, and scam-proof real estate in Coimbatore. Detailed property photos and documentation for every listing." />
+    <meta property="og:image" content="assets/premium_villa.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Go Homes Interior &amp; Construction | Chennai" />
-    <meta name="twitter:description" content="Premium residential and commercial interior design in Chennai. Contact Go Homes for a consultation." />
-    <meta name="twitter:image" content="https://gohomeschennai.com/assets/gc-1.jpg" />
-
-    <!-- TODO: Replace G-XXXXXXXXXX with your GA4 Measurement ID -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-XXXXXXXXXX');
-    </script>
+    <meta name="twitter:title" content="TempleBliss Properties | Real Estate Coimbatore" />
+    <meta name="twitter:description" content="Simple, transparent, and scam-proof real estate in Coimbatore." />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="assets/style.css" />
-    <style>
-      /* ── Hero ── */
-      @keyframes fadeInUp {
-        from { opacity: 0; transform: translateY(30px); }
-        to   { opacity: 1; transform: translateY(0); }
-      }
-
-      @keyframes marqueeScroll {
-        from { transform: translateX(0); }
-        to   { transform: translateX(-50%); }
-      }
-
-      .hero {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        height: 100vh;
-        padding-top: 80px;
-        text-align: center;
-        position: relative;
-        overflow: hidden;
-      }
-
-      .hero__content {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        flex: 1;
-        justify-content: center;
-      }
-
-      .hero__label {
-        font-family: "Inter", sans-serif;
-        font-size: 10px;
-        font-weight: 400;
-        color: var(--gold);
-        letter-spacing: 0.4em;
-        text-transform: uppercase;
-        margin-bottom: 24px;
-        opacity: 0;
-        animation: fadeInUp 0.8s ease forwards;
-        animation-delay: 0.1s;
-      }
-
-      .hero__headline {
-        font-family: "Cormorant Garamond", serif;
-        font-size: clamp(56px, 8vw, 96px);
-        font-weight: 300;
-        line-height: 0.95;
-        letter-spacing: -2px;
-        color: var(--text);
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 0;
-      }
-
-      .hero__headline-line {
-        display: flex;
-        gap: 0.25em;
-      }
-
-      .hero__word {
-        display: inline-block;
-        opacity: 0;
-        animation: fadeInUp 0.8s ease forwards;
-      }
-
-      .hero__subline {
-        font-family: "Inter", sans-serif;
-        font-size: 16px;
-        font-weight: 300;
-        color: var(--text-muted);
-        max-width: 480px;
-        line-height: 1.8;
-        margin-top: 32px;
-        margin-bottom: 44px;
-        opacity: 0;
-        animation: fadeInUp 0.8s ease forwards;
-        animation-delay: 0.9s;
-      }
-
-      .hero__buttons {
-        display: flex;
-        gap: 16px;
-        opacity: 0;
-        animation: fadeInUp 0.8s ease forwards;
-        animation-delay: 1.05s;
-      }
-
-      .hero__marquee-wrap {
-        width: 100%;
-        overflow: hidden;
-        border-top: 1px solid var(--border);
-        padding: 18px 0;
-      }
-
-      .hero__marquee-track {
-        display: flex;
-        width: max-content;
-        animation: marqueeScroll 18s linear infinite;
-      }
-
-      .hero__marquee-text {
-        font-family: "Inter", sans-serif;
-        font-size: 11px;
-        font-weight: 400;
-        color: var(--gold);
-        opacity: 0.6;
-        letter-spacing: 0.25em;
-        white-space: nowrap;
-        padding-right: 0;
-      }
-
-      @media (max-width: 768px) {
-        .hero__headline { font-size: clamp(40px, 10vw, 56px); letter-spacing: -1px; }
-        .hero__subline { font-size: 14px; padding: 0 24px; }
-        .hero__buttons { flex-direction: column; align-items: center; }
-      }
-
-      /* ── Stats Bar ── */
-      .stats {
-        background: var(--bg-alt);
-        padding: 60px 0;
-        border-top: 1px solid var(--border);
-        border-bottom: 1px solid var(--border);
-      }
-
-      .stats__inner {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        max-width: 1100px;
-        margin: 0 auto;
-        padding: 0 5%;
-      }
-
-      .stats__item {
-        flex: 1;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 10px;
-      }
-
-      .stats__number {
-        font-family: "Cormorant Garamond", serif;
-        font-size: clamp(36px, 4vw, 52px);
-        font-weight: 400;
-        color: var(--gold);
-        line-height: 1;
-      }
-
-      .stats__label {
-        font-family: "Inter", sans-serif;
-        font-size: 11px;
-        font-weight: 400;
-        color: var(--text-muted);
-        letter-spacing: 0.2em;
-        text-transform: uppercase;
-      }
-
-      .stats__divider {
-        width: 1px;
-        height: 56px;
-        background: linear-gradient(180deg, var(--gold), var(--rose));
-        opacity: 0.45;
-        flex-shrink: 0;
-        margin: 0 40px;
-      }
-
-      @media (max-width: 768px) {
-        .stats__inner { flex-direction: column; gap: 40px; }
-        .stats__divider { width: 40px; height: 1px; margin: 0; }
-      }
-
-      /* ── About ── */
-      .about {
-        padding: 120px 5%;
-        overflow: hidden;
-        position: relative;
-      }
-
-      .about::after {
-        content: '';
-        position: absolute;
-        top: 50%;
-        right: 5%;
-        width: 400px;
-        height: 400px;
-        border-radius: 50%;
-        background: radial-gradient(circle, rgba(245, 130, 69, 0.035) 0%, transparent 70%);
-        transform: translateY(-50%);
-        pointer-events: none;
-      }
-
-      .about__grid {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 0;
-        max-width: 680px;
-        margin: 0 auto;
-      }
-
-      .about__label {
-        font-family: "Inter", sans-serif;
-        font-size: 10px;
-        font-weight: 400;
-        color: var(--gold);
-        letter-spacing: 0.3em;
-        text-transform: uppercase;
-        margin-bottom: 20px;
-      }
-
-      .about__headline {
-        font-family: "Cormorant Garamond", serif;
-        font-size: clamp(32px, 4vw, 48px);
-        font-weight: 400;
-        color: var(--text);
-        line-height: 1.15;
-      }
-
-      .about__accent {
-        width: 40px;
-        height: 2px;
-        background: linear-gradient(90deg, var(--gold), var(--rose));
-        margin: 24px 0;
-      }
-
-      .about__body {
-        font-family: "Inter", sans-serif;
-        font-size: 16px;
-        font-weight: 300;
-        color: var(--text-muted);
-        line-height: 1.8;
-      }
-
-      @media (max-width: 768px) {
-        .about__headline { font-size: 32px; }
-      }
-
-      /* ── Services ── */
-      .services {
-        padding: 120px 5%;
-        border-top: 1px solid var(--border);
-      }
-
-      .services__header {
-        max-width: 1100px;
-        margin: 0 auto 60px;
-      }
-
-      .services__label {
-        font-family: "Inter", sans-serif;
-        font-size: 10px;
-        font-weight: 400;
-        color: var(--gold);
-        letter-spacing: 0.3em;
-        text-transform: uppercase;
-        margin-bottom: 16px;
-      }
-
-      .services__headline {
-        font-family: "Cormorant Garamond", serif;
-        font-size: clamp(36px, 5vw, 56px);
-        font-weight: 400;
-        color: var(--text);
-        line-height: 1.05;
-      }
-
-      .services__cards {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 24px;
-        max-width: 1100px;
-        margin: 0 auto;
-      }
-
-      .service-card {
-        background: var(--bg-card);
-        border: 1px solid var(--border);
-        border-left: 2px solid transparent;
-        padding: 40px;
-        transition: background 0.4s ease, border-left-color 0.4s ease, box-shadow 0.4s ease;
-      }
-
-      .service-card:hover {
-        background: #1A1A1A;
-        border-left-color: var(--rose);
-        box-shadow: inset 0 0 40px rgba(230, 75, 106, 0.04);
-      }
-
-      .service-card__number {
-        font-family: "Cormorant Garamond", serif;
-        font-size: 48px;
-        font-weight: 400;
-        color: var(--gold);
-        opacity: 0.3;
-        line-height: 1;
-        margin-bottom: 20px;
-      }
-
-      .service-card__title {
-        font-family: "Cormorant Garamond", serif;
-        font-size: 28px;
-        font-weight: 400;
-        color: var(--text);
-        line-height: 1.2;
-      }
-
-      .service-card__body {
-        font-family: "Inter", sans-serif;
-        font-size: 14px;
-        font-weight: 300;
-        color: var(--text-muted);
-        line-height: 1.7;
-        margin-top: 16px;
-      }
-
-      @media (max-width: 768px) {
-        .services__cards { grid-template-columns: 1fr; }
-        .services__headline { font-size: 36px; }
-      }
-
-      /* ── Portfolio ── */
-      .portfolio {
-        padding: 120px 5%;
-        border-top: 1px solid var(--border);
-      }
-
-      .portfolio__header {
-        max-width: 1100px;
-        margin: 0 auto 60px;
-      }
-
-      .portfolio__label {
-        font-family: "Inter", sans-serif;
-        font-size: 10px;
-        font-weight: 400;
-        color: var(--gold);
-        letter-spacing: 0.3em;
-        text-transform: uppercase;
-        margin-bottom: 16px;
-      }
-
-      .portfolio__headline {
-        font-family: "Cormorant Garamond", serif;
-        font-size: clamp(36px, 5vw, 56px);
-        font-weight: 400;
-        color: var(--text);
-        line-height: 1.05;
-      }
-
-      .portfolio__grid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 16px;
-        max-width: 1100px;
-        margin: 0 auto 48px;
-      }
-
-      .portfolio__item {
-        aspect-ratio: 4 / 3;
-        overflow: hidden;
-        position: relative;
-      }
-
-      .portfolio__item img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-        transition: transform 0.5s ease;
-      }
-
-      .portfolio__item:hover img {
-        transform: scale(1.05);
-      }
-
-      .portfolio__overlay {
-        position: absolute;
-        inset: 0;
-        background: rgba(13, 13, 13, 0.88);
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 10px;
-        opacity: 0;
-        transition: opacity 0.4s ease;
-        backdrop-filter: blur(2px);
-      }
-
-      .portfolio__item:hover .portfolio__overlay {
-        opacity: 1;
-      }
-
-      .portfolio__overlay-title {
-        font-family: "Cormorant Garamond", serif;
-        font-size: 24px;
-        font-weight: 400;
-        color: #fff;
-        text-align: center;
-        padding: 0 16px;
-      }
-
-      .portfolio__overlay-link {
-        font-family: "Inter", sans-serif;
-        font-size: 11px;
-        font-weight: 400;
-        color: var(--gold);
-        letter-spacing: 0.2em;
-        text-transform: uppercase;
-      }
-
-      .portfolio__ig-link {
-        display: block;
-        text-align: center;
-        font-family: "Inter", sans-serif;
-        font-size: 14px;
-        font-weight: 400;
-        color: var(--gold);
-        text-decoration: none;
-        max-width: 1100px;
-        margin: 0 auto;
-        transition: opacity 0.2s ease;
-      }
-
-      .portfolio__ig-link:hover { opacity: 0.7; }
-
-      @media (max-width: 768px) {
-        .portfolio__grid { grid-template-columns: 1fr; }
-        .portfolio__headline { font-size: 36px; }
-      }
-
-      /* ── Process ── */
-      .process {
-        padding: 120px 5%;
-        background: var(--bg-alt);
-        border-top: 1px solid var(--border);
-      }
-
-      .process__header {
-        max-width: 1100px;
-        margin: 0 auto 80px;
-      }
-
-      .process__label {
-        font-family: "Inter", sans-serif;
-        font-size: 10px;
-        font-weight: 400;
-        color: var(--gold);
-        letter-spacing: 0.3em;
-        text-transform: uppercase;
-        margin-bottom: 16px;
-      }
-
-      .process__headline {
-        font-family: "Cormorant Garamond", serif;
-        font-size: clamp(36px, 5vw, 56px);
-        font-weight: 400;
-        color: var(--text);
-        line-height: 1.05;
-      }
-
-      .process__steps {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 0;
-        max-width: 1100px;
-        margin: 0 auto;
-        position: relative;
-      }
-
-      .process__steps::before {
-        content: "";
-        position: absolute;
-        top: 20px;
-        left: calc(12.5% + 8px);
-        right: calc(12.5% + 8px);
-        height: 1px;
-        background: linear-gradient(90deg, rgba(245,130,69,0.3) 0%, rgba(230,75,106,0.3) 100%);
-      }
-
-      .process__step {
-        padding: 0 24px 0 0;
-        position: relative;
-      }
-
-      .process__step-num {
-        font-family: "Inter", sans-serif;
-        font-size: 11px;
-        font-weight: 500;
-        color: var(--gold);
-        letter-spacing: 0.15em;
-        margin-bottom: 20px;
-        position: relative;
-        z-index: 1;
-      }
-
-      .process__step-bg {
-        position: absolute;
-        top: -24px;
-        left: -8px;
-        font-family: "Cormorant Garamond", serif;
-        font-size: 120px;
-        font-weight: 400;
-        color: var(--gold);
-        opacity: 0.04;
-        line-height: 1;
-        user-select: none;
-        pointer-events: none;
-      }
-
-      .process__step-title {
-        font-family: "Cormorant Garamond", serif;
-        font-size: 24px;
-        font-weight: 400;
-        color: var(--text);
-        margin-bottom: 14px;
-        line-height: 1.2;
-      }
-
-      .process__step-body {
-        font-family: "Inter", sans-serif;
-        font-size: 14px;
-        font-weight: 300;
-        color: var(--text-muted);
-        line-height: 1.7;
-      }
-
-      @media (max-width: 768px) {
-        .process__steps { grid-template-columns: 1fr; gap: 48px; }
-        .process__steps::before { display: none; }
-        .process__step { padding: 0; }
-        .process__headline { font-size: 36px; }
-      }
-
-      /* ── Testimonials ── */
-      .testimonials {
-        padding: 120px 5%;
-        background: var(--bg-alt);
-        border-top: 1px solid var(--border);
-      }
-
-      .testimonials__header {
-        max-width: 1100px;
-        margin: 0 auto 60px;
-      }
-
-      .testimonials__label {
-        font-family: "Inter", sans-serif;
-        font-size: 10px;
-        font-weight: 400;
-        color: var(--gold);
-        letter-spacing: 0.3em;
-        text-transform: uppercase;
-        margin-bottom: 16px;
-      }
-
-      .testimonials__headline {
-        font-family: "Cormorant Garamond", serif;
-        font-size: clamp(36px, 5vw, 56px);
-        font-weight: 400;
-        color: var(--text);
-        line-height: 1.05;
-      }
-
-      .testimonials__grid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 24px;
-        max-width: 1100px;
-        margin: 0 auto;
-      }
-
-      .tcard {
-        background: var(--bg-card);
-        border: 1px solid var(--border);
-        border-top: 2px solid transparent;
-        border-image: linear-gradient(90deg, var(--gold), var(--rose)) 1;
-        padding: 36px;
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
-        transition: background 0.4s ease, box-shadow 0.4s ease;
-      }
-
-      .tcard:hover {
-        background: #1A1A1A;
-        box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
-      }
-
-      .tcard__stars { display: flex; gap: 3px; }
-
-      .tcard__star {
-        width: 14px;
-        height: 14px;
-        background: linear-gradient(135deg, var(--gold), var(--rose));
-        clip-path: polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);
-      }
-
-      .tcard__body {
-        font-family: "Inter", sans-serif;
-        font-size: 14px;
-        font-weight: 300;
-        color: var(--text-muted);
-        line-height: 1.75;
-        flex: 1;
-      }
-
-      .tcard__footer {
-        display: flex;
-        align-items: center;
-        gap: 14px;
-        padding-top: 16px;
-        border-top: 1px solid var(--border);
-      }
-
-      .tcard__avatar {
-        width: 38px;
-        height: 38px;
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-family: "Cormorant Garamond", serif;
-        font-size: 16px;
-        font-weight: 500;
-        color: #fff;
-        background: linear-gradient(135deg, var(--gold), var(--rose));
-        flex-shrink: 0;
-      }
-
-      .tcard__name {
-        font-family: "Inter", sans-serif;
-        font-size: 13px;
-        font-weight: 500;
-        color: var(--text);
-      }
-
-      .tcard__meta {
-        font-family: "Inter", sans-serif;
-        font-size: 11px;
-        font-weight: 300;
-        color: var(--text-muted);
-        margin-top: 2px;
-      }
-
-      .testimonials__badge {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 10px;
-        margin-top: 48px;
-        max-width: 1100px;
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .testimonials__badge-text {
-        font-family: "Inter", sans-serif;
-        font-size: 12px;
-        font-weight: 400;
-        color: var(--text-muted);
-        letter-spacing: 0.1em;
-      }
-
-      .testimonials__badge-dot {
-        width: 4px;
-        height: 4px;
-        border-radius: 50%;
-        background: var(--gold);
-      }
-
-      @media (max-width: 768px) {
-        .testimonials__grid { grid-template-columns: 1fr; }
-        .testimonials__headline { font-size: 36px; }
-      }
-
-      /* ── Contact ── */
-      .contact {
-        padding: 120px 5%;
-        border-top: 1px solid var(--border);
-      }
-
-      .contact__grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 80px;
-        max-width: 1100px;
-        margin: 0 auto;
-        align-items: start;
-      }
-
-      .contact__label {
-        font-family: "Inter", sans-serif;
-        font-size: 10px;
-        font-weight: 400;
-        color: var(--gold);
-        letter-spacing: 0.3em;
-        text-transform: uppercase;
-        margin-bottom: 20px;
-      }
-
-      .contact__headline {
-        font-family: "Cormorant Garamond", serif;
-        font-size: clamp(32px, 4vw, 52px);
-        font-weight: 400;
-        color: var(--text);
-        line-height: 1.1;
-      }
-
-      .contact__body {
-        font-family: "Inter", sans-serif;
-        font-size: 16px;
-        font-weight: 300;
-        color: var(--text-muted);
-        line-height: 1.8;
-        margin: 24px 0 40px;
-      }
-
-      .contact__whatsapp {
-        display: inline-block;
-        padding: 14px 28px;
-        border: 1px solid var(--gold);
-        background: transparent;
-        color: var(--gold);
-        font-family: "Inter", sans-serif;
-        font-size: 11px;
-        font-weight: 500;
-        letter-spacing: 2px;
-        border-radius: 2px;
-        text-decoration: none;
-        text-transform: uppercase;
-        transition: background 0.35s ease, color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, transform 0.2s ease;
-      }
-
-      .contact__whatsapp:hover {
-        background: var(--rose);
-        border-color: var(--rose);
-        color: #fff;
-        box-shadow: 0 8px 28px rgba(230, 75, 106, 0.4);
-        transform: translateY(-2px);
-      }
-
-      .contact__form {
-        display: flex;
-        flex-direction: column;
-        gap: 32px;
-      }
-
-      .form-field { display: flex; flex-direction: column; gap: 0; }
-
-      .form-field input,
-      .form-field select,
-      .form-field textarea {
-        background: transparent;
-        border: none;
-        border-bottom: 1px solid var(--border);
-        color: var(--text);
-        font-family: "Inter", sans-serif;
-        font-size: 14px;
-        font-weight: 300;
-        padding: 14px 0;
-        outline: none;
-        width: 100%;
-        transition: border-color 0.25s ease;
-        -webkit-appearance: none;
-        appearance: none;
-        border-radius: 0;
-      }
-
-      .form-field select { cursor: pointer; }
-      .form-field select option { background: #151515; color: var(--text); }
-      .form-field textarea { resize: none; }
-      .form-field input::placeholder,
-      .form-field textarea::placeholder { color: var(--text-muted); }
-      .form-field select:invalid { color: var(--text-muted); }
-      .form-field input:focus,
-      .form-field select:focus,
-      .form-field textarea:focus { border-bottom-color: var(--gold); }
-
-      .form__submit {
-        background: var(--gold);
-        border: 1px solid var(--gold);
-        color: #0D0D0D;
-        font-family: "Inter", sans-serif;
-        font-size: 11px;
-        font-weight: 500;
-        letter-spacing: 2px;
-        text-transform: uppercase;
-        padding: 16px;
-        width: 100%;
-        border-radius: 2px;
-        cursor: pointer;
-        transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, transform 0.2s ease;
-      }
-
-      .form__submit:hover {
-        background: var(--rose);
-        border-color: var(--rose);
-        box-shadow: 0 8px 28px rgba(230, 75, 106, 0.4);
-        transform: translateY(-1px);
-      }
-
-      @media (max-width: 768px) {
-        .contact__grid { grid-template-columns: 1fr; gap: 48px; }
-        .contact__headline { font-size: 34px; }
-      }
-
-      /* ── Global mobile section padding ── */
-      @media (max-width: 768px) {
-        .about,
-        .services,
-        .portfolio,
-        .process,
-        .testimonials,
-        .contact {
-          padding: 80px 6%;
-        }
-      }
-
-      /* ── Content layer ── */
-      .hero, .stats, .about, .services, .portfolio, .process, .testimonials, .contact, .footer {
-        position: relative;
-        z-index: 1;
-      }
-    </style>
   </head>
-  <body>
+  <body class="is-home">
     <div class="page-overlay" aria-hidden="true"></div>
+
     <div class="gradient-bg" aria-hidden="true">
       <div class="gradient-bg__blob gradient-bg__blob--1"></div>
       <div class="gradient-bg__blob gradient-bg__blob--2"></div>
@@ -877,348 +34,612 @@
       <div class="gradient-bg__blob gradient-bg__blob--6"></div>
     </div>
 
+    <!-- Navigation Bar -->
     <nav class="nav" id="nav">
-      <a href="index.html" class="nav__brand" aria-label="Go Homes Interior &amp; Construction">
-        <img src="assets/gc-interior.png" alt="Go Homes Interior &amp; Construction" class="nav__logo-img" />
+      <a href="index.html" class="nav__brand" aria-label="TempleBliss Properties — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0.5" y="0.5" width="39" height="39" rx="11" fill="#21402F"/>
+            <rect x="9" y="27" width="22" height="3.4" rx="1.2" fill="#F4F0E7"/>
+            <rect x="11" y="22.4" width="18" height="3.2" rx="1.2" fill="#F4F0E7"/>
+            <rect x="13" y="18" width="14" height="3.1" rx="1.1" fill="#F4F0E7"/>
+            <rect x="15" y="13.7" width="10" height="3" rx="1" fill="#F4F0E7"/>
+            <path d="M20 7.2 L25 13.4 L15 13.4 Z" fill="#F4F0E7"/>
+            <circle cx="20" cy="6" r="1.7" fill="#C2613C"/>
+            <rect x="18" y="27" width="4" height="3.4" rx="1" fill="#21402F"/>
+          </svg>
+        </span>
+        <span class="brand-word">
+          <span class="nav__brand-title">TempleBliss</span>
+          <span class="nav__brand-sub">Properties</span>
+        </span>
       </a>
       <div class="nav__pill">
         <a href="index.html" class="nav__link active">Home</a>
+        <a href="properties.html" class="nav__link">Properties</a>
+        <a href="index.html#areas" class="nav__link">Areas</a>
         <a href="about.html" class="nav__link">About</a>
-        <a href="#services" class="nav__link">Services</a>
-        <a href="#portfolio" class="nav__link">Portfolio</a>
+        <a href="index.html#education" class="nav__link">Education</a>
         <a href="contact.html" class="nav__link">Contact</a>
       </div>
+      <button class="btn btn--primary nav__cta-btn" onclick="location.href='tel:+917904429297'">Call Now</button>
       <button class="nav__hamburger" id="navHamburger" aria-label="Open menu">&#9776;</button>
     </nav>
 
+    <!-- Mobile Navigation Drawer -->
     <div class="nav__mobile-menu" id="navMobileMenu" role="dialog" aria-modal="true" aria-label="Site navigation">
       <button class="nav__mobile-close" id="navMobileClose" aria-label="Close menu">&#10005;</button>
       <a href="index.html" class="nav__mobile-link active">Home</a>
+      <a href="properties.html" class="nav__mobile-link">Properties</a>
+      <a href="index.html#areas" class="nav__mobile-link">Areas</a>
       <a href="about.html" class="nav__mobile-link">About</a>
-      <a href="#services" class="nav__mobile-link">Services</a>
-      <a href="#portfolio" class="nav__mobile-link">Portfolio</a>
+      <a href="index.html#education" class="nav__mobile-link">Education</a>
       <a href="contact.html" class="nav__mobile-link">Contact</a>
-      <span class="nav__mobile-tagline">Go Homes &middot; Chennai</span>
+      <a href="tel:+917904429297" class="nav__mobile-cta">Call Now</a>
+      <span class="nav__mobile-tagline">TempleBliss &middot; Coimbatore</span>
     </div>
 
-    <!-- Hero -->
-    <section class="hero" id="hero">
-      <div class="hero__content">
-        <p class="hero__label">Chennai&#39;s Premium Interior Studio</p>
+    <!-- Hero Section -->
+    <section class="hero-immersive" id="hero">
+      <!-- Dot Grid Overlay -->
+      <div class="hero-grid-pattern"></div>
 
-        <h1 class="hero__headline">
-          <span class="hero__headline-line">
-            <span class="hero__word" style="animation-delay:0.25s">SPACES</span>
-            <span class="hero__word" style="animation-delay:0.40s">THAT</span>
-          </span>
-          <span class="hero__headline-line">
-            <span class="hero__word" style="animation-delay:0.55s">SPEAK</span>
-            <span class="hero__word" style="animation-delay:0.70s">FOR</span>
-            <span class="hero__word" style="animation-delay:0.85s">YOU</span>
-          </span>
+      <div class="container hero-immersive__content reveal">
+        <h1 class="hero-immersive__headline">
+          Find Your Dream<br>Home in <em>Coimbatore</em>
         </h1>
-
-        <p class="hero__subline">
-          We design and build residential &amp; commercial interiors that become
-          the standard, not the reference.
+        <p class="hero-immersive__body">
+          Transparent prices. Verified listings. Detailed photos and legal documentation for every property. Scam-free guidance directly from Mr. Gokul Prasad.
         </p>
-
-        <div class="hero__buttons">
-          <a href="#contact" class="btn btn--primary">Start Your Project</a>
-          <a href="#portfolio" class="btn btn--secondary">View Our Work</a>
+        
+        <!-- Interactive Search Tab Widget -->
+        <div class="search-widget">
+          <div class="search-widget__tabs">
+            <button type="button" class="search-widget__tab active" data-tab="buy">Buy</button>
+            <button type="button" class="search-widget__tab" data-tab="rent">Rent</button>
+            <button type="button" class="search-widget__tab" data-tab="plots">Plots</button>
+          </div>
+          <form class="search-widget__form" id="searchForm">
+            <input type="hidden" name="tab" id="searchTabInput" value="buy" />
+            
+            <div class="search-widget__field">
+              <label for="searchLocation">Location</label>
+              <select id="searchLocation" name="location" class="search-widget__select">
+                <option value="">Any Location</option>
+                <option value="Jothipuram">Jothipuram</option>
+                <option value="Ganapathy">Ganapathy</option>
+                <option value="Veerapandi">Veerapandi Pirivu</option>
+                <option value="Periyanaickenpalayam">Periyanaickenpalayam</option>
+              </select>
+            </div>
+            
+            <div class="search-widget__field">
+              <label for="searchType">Property Type</label>
+              <select id="searchType" name="type" class="search-widget__select">
+                <option value="">Any Type</option>
+                <option value="1bhk">1BHK Home</option>
+                <option value="2bhk_3bhk">Villa / Family Home</option>
+                <option value="plot">Plot</option>
+                <option value="commercial">Commercial Space</option>
+                <option value="agricultural">Agricultural Land</option>
+              </select>
+            </div>
+            
+            <div class="search-widget__field">
+              <label for="searchBudget">Max Budget</label>
+              <select id="searchBudget" name="budget" class="search-widget__select">
+                <option value="any">Any Budget</option>
+                <option value="25">Under ₹25 Lakhs</option>
+                <option value="50">Under ₹50 Lakhs</option>
+                <option value="75">Under ₹75 Lakhs</option>
+                <option value="100">Under ₹1 Crore</option>
+              </select>
+            </div>
+            
+            <button type="submit" class="search-widget__btn">Find Properties</button>
+          </form>
         </div>
-      </div>
 
-      <div class="hero__marquee-wrap">
-        <div class="hero__marquee-track">
-          <span class="hero__marquee-text">RESIDENTIAL &nbsp;·&nbsp; COMMERCIAL &nbsp;·&nbsp; TURNKEY &nbsp;·&nbsp; LUXURY &nbsp;·&nbsp; CHENNAI &nbsp;·&nbsp; RESIDENTIAL &nbsp;·&nbsp; COMMERCIAL &nbsp;·&nbsp; TURNKEY &nbsp;·&nbsp; LUXURY &nbsp;·&nbsp; CHENNAI &nbsp;·&nbsp; RESIDENTIAL &nbsp;·&nbsp; COMMERCIAL &nbsp;·&nbsp; TURNKEY &nbsp;·&nbsp; LUXURY &nbsp;·&nbsp; CHENNAI &nbsp;·&nbsp; RESIDENTIAL &nbsp;·&nbsp; COMMERCIAL &nbsp;·&nbsp; TURNKEY &nbsp;·&nbsp; LUXURY &nbsp;·&nbsp; CHENNAI &nbsp;·&nbsp; </span>
-          <span class="hero__marquee-text" aria-hidden="true">RESIDENTIAL &nbsp;·&nbsp; COMMERCIAL &nbsp;·&nbsp; TURNKEY &nbsp;·&nbsp; LUXURY &nbsp;·&nbsp; CHENNAI &nbsp;·&nbsp; RESIDENTIAL &nbsp;·&nbsp; COMMERCIAL &nbsp;·&nbsp; TURNKEY &nbsp;·&nbsp; LUXURY &nbsp;·&nbsp; CHENNAI &nbsp;·&nbsp; RESIDENTIAL &nbsp;·&nbsp; COMMERCIAL &nbsp;·&nbsp; TURNKEY &nbsp;·&nbsp; LUXURY &nbsp;·&nbsp; CHENNAI &nbsp;·&nbsp; RESIDENTIAL &nbsp;·&nbsp; COMMERCIAL &nbsp;·&nbsp; TURNKEY &nbsp;·&nbsp; LUXURY &nbsp;·&nbsp; CHENNAI &nbsp;·&nbsp; </span>
+        <!-- Bouncing Scroll Down Mouse Indicator -->
+        <div class="scroll-indicator" onclick="document.getElementById('properties').scrollIntoView({behavior: 'smooth'})">
+          <div class="scroll-indicator__mouse">
+            <div class="scroll-indicator__wheel"></div>
+          </div>
+          <span class="scroll-indicator__text">Scroll Down</span>
         </div>
       </div>
     </section>
 
-    <!-- Stats Bar -->
-    <section class="stats">
-      <div class="stats__inner">
-        <div class="stats__item reveal">
-          <span class="stats__number">400+</span>
-          <span class="stats__label">Happy Clients</span>
-        </div>
-        <div class="stats__divider" aria-hidden="true"></div>
-        <div class="stats__item reveal reveal-delay-1">
-          <span class="stats__number">Residential</span>
-          <span class="stats__label">&amp; Commercial</span>
-        </div>
-        <div class="stats__divider" aria-hidden="true"></div>
-        <div class="stats__item reveal reveal-delay-2">
-          <span class="stats__number">Chennai</span>
-          <span class="stats__label">Designed &amp; Built</span>
-        </div>
-        <div class="stats__divider" aria-hidden="true"></div>
-        <div class="stats__item reveal reveal-delay-3">
-          <span class="stats__number">Turnkey</span>
-          <span class="stats__label">Interior Specialists</span>
+    <!-- Success Counter / Stats Section -->
+    <section class="stats-bar">
+      <div class="container">
+        <div class="stats-bar__card reveal">
+          <div class="stats-bar__grid">
+            <div class="stats-bar__item">
+              <span class="stats-bar__number">500+</span>
+              <span class="stats-bar__label">Families Trust Us</span>
+            </div>
+            <div class="stats-bar__divider" aria-hidden="true"></div>
+            <div class="stats-bar__item">
+              <span class="stats-bar__number">189+</span>
+              <span class="stats-bar__label">Properties Verified</span>
+            </div>
+            <div class="stats-bar__divider" aria-hidden="true"></div>
+            <div class="stats-bar__item">
+              <span class="stats-bar__number">100%</span>
+              <span class="stats-bar__label">Transparent Process</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- About -->
-    <section class="about" id="about">
-      <div class="about__grid">
+    <!-- Brand Story Section (About) -->
+    <section class="about-story" id="about">
+      <div class="container grid-2">
         <div class="reveal">
-          <p class="about__label">About the Studio</p>
-          <h2 class="about__headline">We Don&rsquo;t Just Design Spaces.<br>We Build Experiences.</h2>
-          <div class="about__accent"></div>
-          <p class="about__body">
-            Go Homes Interior &amp; Construction brings together architecture, craft, and
-            precision to create spaces that reflect the people who live and work in them.
-            Based in Chennai. Built for excellence.
-          </p>
+          <div class="about-story__card">
+            <p class="section-label">Our Identity</p>
+            <h2 class="section-headline" style="margin-bottom: 24px;">Real Estate Made <em>Simple</em>.</h2>
+            <p class="about-story__body">
+              At TempleBliss Properties, we are redefining real estate in Coimbatore. Guided by our founder Mr. Gokul Prasad, we are committed to complete transparency, verified listings, and a 100% scam-proof experience.
+            </p>
+            <p class="about-story__body" style="margin-bottom: 40px;">
+              We publish educational buyer guides to protect our community and provide complete documentation and verified photographs for every listing. We prove that trust is built on honesty, not hard sales.
+            </p>
+            <a href="about.html" class="btn btn--primary">Meet Gokul Prasad</a>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <div class="image-overlap-decor">
+            <img src="assets/gated_community_interior.png" alt="Luxury Gated Community Interior Showcase" />
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Services -->
-    <section class="services" id="services">
-      <div class="services__header reveal">
-        <p class="services__label">What We Do</p>
-        <h2 class="services__headline">End-to-End Interior Solutions</h2>
+    <!-- Featured Properties Grid Section -->
+    <section class="section-padding bg-cream" id="properties">
+      <div class="container reveal" style="margin-bottom: 60px;">
+        <p class="section-label">Latest Listings</p>
+        <h2 class="section-headline">Latest Listings Across Coimbatore</h2>
+        <p class="section-sub center">All properties include detailed photos and documentation</p>
       </div>
-      <div class="services__cards">
-        <div class="service-card reveal">
-          <div class="service-card__number">01</div>
-          <h3 class="service-card__title">Residential Interiors</h3>
-          <p class="service-card__body">From living rooms to full home makeovers &mdash; every space designed to feel like yours.</p>
+      
+      <div class="container grid-3" style="margin-bottom: 48px;">
+        <!-- Card 1 -->
+        <div class="property-card reveal">
+          <div class="property-card__media">
+            <img src="assets/premium_villa.png" alt="3BHK Premium Villa Jothipuram" class="property-card__img" loading="lazy" />
+          </div>
+          <div class="property-card__content">
+            <div class="property-card__badge-row">
+              <span class="badge badge--villa">Villa</span>
+            </div>
+            <h3 class="property-card__title">Premium Residential Villa</h3>
+            <div class="property-card__location">Jothipuram, Coimbatore</div>
+            <div class="property-card__price">₹45 Lakhs</div>
+            <div class="property-card__specs">
+              <span>3 BHK</span>
+              <span>1100 sqft</span>
+              <span>Ready to move</span>
+            </div>
+            <a href="properties.html" class="property-card__link">View Details <span>&rarr;</span></a>
+          </div>
         </div>
-        <div class="service-card reveal reveal-delay-1">
-          <div class="service-card__number">02</div>
-          <h3 class="service-card__title">Commercial Spaces</h3>
-          <p class="service-card__body">Offices, retail, hospitality &mdash; interiors that make your brand tangible.</p>
+
+        <!-- Card 2 -->
+        <div class="property-card reveal reveal-delay-1">
+          <div class="property-card__media">
+            <img src="assets/modern_home.png" alt="2BHK Modern Home Veerapandi" class="property-card__img" loading="lazy" />
+          </div>
+          <div class="property-card__content">
+            <div class="property-card__badge-row">
+              <span class="badge badge--home">Home</span>
+            </div>
+            <h3 class="property-card__title">Modern Family Home</h3>
+            <div class="property-card__location">Veerapandi Pirivu, Coimbatore</div>
+            <div class="property-card__price">₹65 Lakhs</div>
+            <div class="property-card__specs">
+              <span>2 BHK</span>
+              <span>1600 sqft</span>
+              <span>Ready to move</span>
+            </div>
+            <a href="properties.html" class="property-card__link">View Details <span>&rarr;</span></a>
+          </div>
         </div>
-        <div class="service-card reveal reveal-delay-2">
-          <div class="service-card__number">03</div>
-          <h3 class="service-card__title">Full Turnkey Projects</h3>
-          <p class="service-card__body">Design, execution, handover. You approve. We deliver. Completely.</p>
+
+        <!-- Card 3 -->
+        <div class="property-card reveal reveal-delay-2">
+          <div class="property-card__media">
+            <img src="assets/residential_plot.png" alt="Plot Ganapathy" class="property-card__img" loading="lazy" />
+          </div>
+          <div class="property-card__content">
+            <div class="property-card__badge-row">
+              <span class="badge badge--plot">Plot</span>
+            </div>
+            <h3 class="property-card__title">Approved Residential Plot</h3>
+            <div class="property-card__location">Ganapathy, Coimbatore</div>
+            <div class="property-card__price">₹28 Lakhs</div>
+            <div class="property-card__specs">
+              <span>Layout Plot</span>
+              <span>1500 sqft</span>
+              <span>Ready to build</span>
+            </div>
+            <a href="properties.html" class="property-card__link">View Details <span>&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="container text-center">
+        <a href="properties.html" class="btn btn--primary">Browse All Listings</a>
+      </div>
+    </section>
+
+    <!-- Areas We Serve Section -->
+    <section class="section-padding bg-white" id="areas">
+      <div class="container reveal" style="margin-bottom: 60px;">
+        <p class="section-label">Neighborhoods</p>
+        <h2 class="section-headline">Properties in Your Favorite Coimbatore Areas</h2>
+      </div>
+
+      <div class="container grid-4">
+        <!-- Location 1 -->
+        <div class="neighborhood-card reveal">
+          <img src="assets/jothipuram.png" alt="Jothipuram Neighborhood" class="neighborhood-card__image" loading="lazy" />
+          <div class="neighborhood-card__overlay">
+            <h3 class="neighborhood-card__title">Jothipuram</h3>
+            <p class="neighborhood-card__sub">Modern 2BHK &amp; 3BHK homes</p>
+            <a href="properties.html?location=Jothipuram" class="neighborhood-card__link">Explore Jothipuram &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Location 2 -->
+        <div class="neighborhood-card reveal reveal-delay-1">
+          <img src="assets/ganapathy.png" alt="Ganapathy Neighborhood" class="neighborhood-card__image" loading="lazy" />
+          <div class="neighborhood-card__overlay">
+            <h3 class="neighborhood-card__title">Ganapathy</h3>
+            <p class="neighborhood-card__sub">Affordable 1BHK &amp; plots</p>
+            <a href="properties.html?location=Ganapathy" class="neighborhood-card__link">Explore Ganapathy &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Location 3 -->
+        <div class="neighborhood-card reveal reveal-delay-2">
+          <img src="assets/veerapandi.png" alt="Veerapandi Pirivu Neighborhood" class="neighborhood-card__image" loading="lazy" />
+          <div class="neighborhood-card__overlay">
+            <h3 class="neighborhood-card__title">Veerapandi Pirivu</h3>
+            <p class="neighborhood-card__sub">Family homes &amp; villas</p>
+            <a href="properties.html?location=Veerapandi" class="neighborhood-card__link">Explore Veerapandi &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Location 4 -->
+        <div class="neighborhood-card reveal reveal-delay-3">
+          <img src="assets/periyanaickenpalayam.png" alt="Periyanaickenpalayam Neighborhood" class="neighborhood-card__image" loading="lazy" />
+          <div class="neighborhood-card__overlay">
+            <h3 class="neighborhood-card__title">Periyanaickenpalayam</h3>
+            <p class="neighborhood-card__sub">Commercial &amp; residential</p>
+            <a href="properties.html?location=Periyanaickenpalayam" class="neighborhood-card__link">Explore &rarr;</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Portfolio -->
-    <section class="portfolio" id="portfolio">
-      <div class="portfolio__header reveal">
-        <p class="portfolio__label">Our Work</p>
-        <h2 class="portfolio__headline">Spaces We&rsquo;ve Brought to Life</h2>
+    <!-- Property Types Section -->
+    <section class="section-padding bg-cream" id="property-types">
+      <div class="container reveal" style="margin-bottom: 60px; text-align: center;">
+        <p class="section-label">Property Types</p>
+        <h2 class="section-headline">What Type of Property Are You Looking For?</h2>
       </div>
-      <div class="portfolio__grid">
-        <div class="portfolio__item reveal">
-          <img src="assets/gc-1.jpg" alt="Residential project 1" loading="lazy" />
-          <div class="portfolio__overlay">
-            <span class="portfolio__overlay-title">Urban Residence, Adyar</span>
-            <span class="portfolio__overlay-link">View Project</span>
-          </div>
-        </div>
-        <div class="portfolio__item reveal reveal-delay-1">
-          <img src="assets/gc-2.jpg" alt="Commercial project 1" loading="lazy" />
-          <div class="portfolio__overlay">
-            <span class="portfolio__overlay-title">Boutique Office, Anna Nagar</span>
-            <span class="portfolio__overlay-link">View Project</span>
-          </div>
-        </div>
-        <div class="portfolio__item reveal reveal-delay-2">
-          <img src="assets/gc-3.jpg" alt="Residential project 2" loading="lazy" />
-          <div class="portfolio__overlay">
-            <span class="portfolio__overlay-title">Penthouse Suite, OMR</span>
-            <span class="portfolio__overlay-link">View Project</span>
-          </div>
-        </div>
-        <div class="portfolio__item reveal">
-          <img src="assets/gc-4.jpg" alt="Turnkey project 1" loading="lazy" />
-          <div class="portfolio__overlay">
-            <span class="portfolio__overlay-title">Turnkey Villa, ECR</span>
-            <span class="portfolio__overlay-link">View Project</span>
-          </div>
-        </div>
-        <div class="portfolio__item reveal reveal-delay-1">
-          <img src="assets/gc-5.jpg" alt="Commercial project 2" loading="lazy" />
-          <div class="portfolio__overlay">
-            <span class="portfolio__overlay-title">Restaurant Interior, T. Nagar</span>
-            <span class="portfolio__overlay-link">View Project</span>
-          </div>
-        </div>
-        <div class="portfolio__item reveal reveal-delay-2">
-          <img src="assets/gc-6.jpg" alt="Residential project 3" loading="lazy" />
-          <div class="portfolio__overlay">
-            <span class="portfolio__overlay-title">Modern Apartment, Velachery</span>
-            <span class="portfolio__overlay-link">View Project</span>
-          </div>
-        </div>
-      </div>
-      <a
-        href="https://instagram.com/go_homes_designer"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="portfolio__ig-link reveal"
-      ><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:8px"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>Follow our work on Instagram &rarr;</a>
-    </section>
 
-    <!-- Process -->
-    <section class="process">
-      <div class="process__header reveal">
-        <p class="process__label">How It Works</p>
-        <h2 class="process__headline">From Vision to Reality</h2>
-      </div>
-      <div class="process__steps">
-        <div class="process__step reveal">
-          <span class="process__step-bg" aria-hidden="true">01</span>
-          <p class="process__step-num">01</p>
-          <h3 class="process__step-title">Consultation</h3>
-          <p class="process__step-body">We understand your space, budget, vision.</p>
+      <div class="container grid-3">
+        <!-- Card 1 -->
+        <div class="type-card reveal">
+          <div class="type-card__icon-wrap">
+            <svg class="type-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <h3 class="type-card__title">1BHK Homes</h3>
+          <p class="type-card__body">Compact, affordable, and fully move-in ready options for small families and working professionals.</p>
         </div>
-        <div class="process__step reveal reveal-delay-1">
-          <span class="process__step-bg" aria-hidden="true">02</span>
-          <p class="process__step-num">02</p>
-          <h3 class="process__step-title">Design</h3>
-          <p class="process__step-body">Concepts, moodboards, and 3D walkthroughs.</p>
+
+        <!-- Card 2 -->
+        <div class="type-card reveal reveal-delay-1">
+          <div class="type-card__icon-wrap">
+            <svg class="type-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/>
+              <path d="M3 10a2 2 0 0 1 .707-1.535l9-7a2 2 0 0 1 2.586 0l9 7A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+            </svg>
+          </div>
+          <h3 class="type-card__title">2BHK &amp; 3BHK Homes</h3>
+          <p class="type-card__body">Premium residential apartments and houses with modern facilities in top Coimbatore school hubs.</p>
         </div>
-        <div class="process__step reveal reveal-delay-2">
-          <span class="process__step-bg" aria-hidden="true">03</span>
-          <p class="process__step-num">03</p>
-          <h3 class="process__step-title">Execution</h3>
-          <p class="process__step-body">Our team builds it. On time. On budget.</p>
+
+        <!-- Card 3 -->
+        <div class="type-card reveal reveal-delay-2">
+          <div class="type-card__icon-wrap">
+            <svg class="type-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>
+            </svg>
+          </div>
+          <h3 class="type-card__title">Residential Plots</h3>
+          <p class="type-card__body">Approved layouts ready for immediate construction. Perfect to build your customized home from scratch.</p>
         </div>
-        <div class="process__step reveal reveal-delay-3">
-          <span class="process__step-bg" aria-hidden="true">04</span>
-          <p class="process__step-num">04</p>
-          <h3 class="process__step-title">Handover</h3>
-          <p class="process__step-body">You walk into the space you imagined.</p>
+
+        <!-- Card 4 -->
+        <div class="type-card reveal">
+          <div class="type-card__icon-wrap">
+            <svg class="type-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 1.5 1.5M15.5 7.5 14 6"/>
+            </svg>
+          </div>
+          <h3 class="type-card__title">Rental Properties</h3>
+          <p class="type-card__body">High-yield residential properties or verified rental spaces in prominent commercial areas.</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="type-card reveal reveal-delay-1">
+          <div class="type-card__icon-wrap">
+            <svg class="type-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22V12m0 0c0-2 2-4 4-4m-4 4c0-2-2-4-4-4"/>
+              <path d="M12 2a10 10 0 0 1 10 10c0 5.523-4.477 10-10 10S2 17.523 2 12A10 10 0 0 1 12 2z"/>
+            </svg>
+          </div>
+          <h3 class="type-card__title">Agricultural Land</h3>
+          <p class="type-card__body">Invest in productive farming land with water rights, perfect for coconut cultivation or farmhouses.</p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="type-card reveal reveal-delay-2">
+          <div class="type-card__icon-wrap">
+            <svg class="type-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/>
+              <line x1="9" y1="22" x2="9" y2="16"/>
+              <line x1="15" y1="22" x2="15" y2="16"/>
+              <line x1="9" y1="16" x2="15" y2="16"/>
+              <path d="M8 6h2v2H8zm6 0h2v2h-2zm-6 5h2v2H8zm6 0h2v2h-2z"/>
+            </svg>
+          </div>
+          <h3 class="type-card__title">Commercial Properties</h3>
+          <p class="type-card__body">Premium retail locations, commercial office buildings, and warehouses in high-traffic commercial zones.</p>
         </div>
       </div>
     </section>
 
-    <!-- Testimonials -->
-    <section class="testimonials" id="testimonials">
-      <div class="testimonials__header reveal">
-        <p class="testimonials__label">Client Stories</p>
-        <h2 class="testimonials__headline">What Our Clients Say</h2>
+    <!-- Property Details & Documentation Section -->
+    <section class="section-padding bg-white" id="property-gallery">
+      <div class="container reveal" style="margin-bottom: 60px; text-align: center;">
+        <p class="section-label">Property Gallery</p>
+        <h2 class="section-headline">Property Details &amp; Documentation</h2>
+        <p class="section-sub center">Detailed property information, photos, and documentation for informed decisions</p>
       </div>
-      <div class="testimonials__grid">
-        <div class="tcard reveal">
-          <div class="tcard__stars">
-            <div class="tcard__star"></div><div class="tcard__star"></div><div class="tcard__star"></div><div class="tcard__star"></div><div class="tcard__star"></div>
+
+      <div class="container grid-4">
+        <!-- Photo 1 -->
+        <div class="gallery-card reveal">
+          <img src="assets/premium_villa.png" alt="3BHK Villa, Jothipuram" class="gallery-card__img" loading="lazy" />
+          <div class="gallery-card__overlay">
+            <h3 class="gallery-card__title">3BHK Villa, Jothipuram</h3>
+            <a href="properties.html" class="btn btn--primary gallery-card__btn">View Details</a>
           </div>
-          <p class="tcard__body">&ldquo;Mr. Syed did a great job with our construction and interior work. The team was professional, completed the project on time, and the final design was exactly what we wanted. Highly recommended!&rdquo;</p>
-          <div class="tcard__footer">
-            <div class="tcard__avatar">S</div>
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="gallery-card reveal reveal-delay-1">
+          <img src="assets/coconut_farm.png" alt="Agricultural Land, Veerapandi" class="gallery-card__img" loading="lazy" />
+          <div class="gallery-card__overlay">
+            <h3 class="gallery-card__title">Agricultural Land, Veerapandi</h3>
+            <a href="properties.html" class="btn btn--primary gallery-card__btn">View Details</a>
+          </div>
+        </div>
+
+        <!-- Photo 3 -->
+        <div class="gallery-card reveal reveal-delay-2">
+          <img src="assets/modern_home.png" alt="2BHK Villa, Veerapandi" class="gallery-card__img" loading="lazy" />
+          <div class="gallery-card__overlay">
+            <h3 class="gallery-card__title">2BHK Villa, Veerapandi</h3>
+            <a href="properties.html" class="btn btn--primary gallery-card__btn">View Details</a>
+          </div>
+        </div>
+
+        <!-- Photo 4 -->
+        <div class="gallery-card reveal reveal-delay-3">
+          <img src="assets/residential_plot.png" alt="Residential Plot, Ganapathy" class="gallery-card__img" loading="lazy" />
+          <div class="gallery-card__overlay">
+            <h3 class="gallery-card__title">Residential Plot, Ganapathy</h3>
+            <a href="properties.html" class="btn btn--primary gallery-card__btn">View Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Consumer Awareness / Education Section -->
+    <section class="section-padding bg-cream" id="education">
+      <div class="container reveal" style="margin-bottom: 60px; text-align: center;">
+        <p class="section-label">Protect Yourself</p>
+        <h2 class="section-headline">Real Estate Scam Prevention</h2>
+        <p class="section-sub center">Build trust first. Verify listings and protect your hard-earned savings.</p>
+      </div>
+
+      <div class="container grid-3">
+        <!-- Card 1 -->
+        <div class="edu-card reveal">
+          <div class="edu-card__icon-wrap">
+            <svg class="edu-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
+              <line x1="12" y1="9" x2="12" y2="13"/>
+              <line x1="12" y1="17" x2="12.01" y2="17"/>
+            </svg>
+          </div>
+          <h3 class="edu-card__title">Red Flags to Watch For</h3>
+          <p class="edu-card__body">Learn about pricing structures that are too good to be true, missing ownership documentation, or extreme token demands.</p>
+          <a href="javascript:void(0)" onclick="openEduModal('redflags')" class="edu-card__link">Learn More &rarr;</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="edu-card reveal reveal-delay-1">
+          <div class="edu-card__icon-wrap">
+            <svg class="edu-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+          </div>
+          <h3 class="edu-card__title">Verification Checklist</h3>
+          <p class="edu-card__body">A comprehensive roadmap of documents to verify, including Parent Deeds, Patta, EC, and local layouts.</p>
+          <a href="javascript:void(0)" onclick="openEduModal('checklist')" class="edu-card__link">Get Checklist &rarr;</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="edu-card reveal reveal-delay-2">
+          <div class="edu-card__icon-wrap">
+            <svg class="edu-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3 class="edu-card__title">Your Rights as a Buyer</h3>
+          <p class="edu-card__body">Understand the consumer protection guidelines, legal pathways, and buyer guarantees you are entitled to in Tamil Nadu.</p>
+          <a href="javascript:void(0)" onclick="openEduModal('buyerrights')" class="edu-card__link">Read Guide &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials / Social Proof Section -->
+    <section class="section-padding bg-white" id="testimonials">
+      <div class="container reveal" style="margin-bottom: 60px; text-align: center;">
+        <p class="section-label">Verified Reviews</p>
+        <h2 class="section-headline">Trusted by Families in Coimbatore</h2>
+      </div>
+
+      <div class="container grid-3">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card reveal">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__body">"I was worried about document forgery in plots, but Gokul Prasad checked the parent deeds himself and explained the EC status. Their detailed photography saved me three site visits. Outstanding honesty!"</p>
+          <div class="testimonial-card__footer">
+            <div class="testimonial-card__avatar">RK</div>
             <div>
-              <div class="tcard__name">Siva Ram</div>
-              <div class="tcard__meta">Google Review &middot; 9 months ago</div>
+              <div class="testimonial-card__name">Rajesh Kumar</div>
+              <div class="testimonial-card__meta">Villa in Jothipuram</div>
             </div>
           </div>
         </div>
-        <div class="tcard reveal reveal-delay-1">
-          <div class="tcard__stars">
-            <div class="tcard__star"></div><div class="tcard__star"></div><div class="tcard__star"></div><div class="tcard__star"></div><div class="tcard__star"></div>
-          </div>
-          <p class="tcard__body">&ldquo;They turned our house into a home. The warmth and comfort we feel now is amazing. Every corner was thoughtfully designed with both style and practicality in mind. Thanks Mr. Syed Ayub for the great work.&rdquo;</p>
-          <div class="tcard__footer">
-            <div class="tcard__avatar">V</div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__body">"Found TempleBliss on Instagram. Their content on real estate scams is very educational. Bought our plot in Ganapathy with zero hassle. Completely transparent pricing."</p>
+          <div class="testimonial-card__footer">
+            <div class="testimonial-card__avatar">MK</div>
             <div>
-              <div class="tcard__name">Vai Ravan</div>
-              <div class="tcard__meta">Google Review &middot; 8 months ago</div>
+              <div class="testimonial-card__name">Meera Krishnan</div>
+              <div class="testimonial-card__meta">Plot in Ganapathy</div>
             </div>
           </div>
         </div>
-        <div class="tcard reveal reveal-delay-2">
-          <div class="tcard__stars">
-            <div class="tcard__star"></div><div class="tcard__star"></div><div class="tcard__star"></div><div class="tcard__star"></div><div class="tcard__star"></div>
-          </div>
-          <p class="tcard__body">&ldquo;Loved working with this team &mdash; very friendly and reliable. They understood what I needed and delivered it perfectly. Great experience from start to finish.&rdquo;</p>
-          <div class="tcard__footer">
-            <div class="tcard__avatar">M</div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__body">"TempleBliss is a game-changer for NRI buyers. Detailed documentation and photos meant I knew exactly what I was paying for. Smooth transaction, highly recommended."</p>
+          <div class="testimonial-card__footer">
+            <div class="testimonial-card__avatar">AH</div>
             <div>
-              <div class="tcard__name">Manibalan R</div>
-              <div class="tcard__meta">Google Review &middot; 9 months ago</div>
+              <div class="testimonial-card__name">Anwar Hussain</div>
+              <div class="testimonial-card__meta">Commercial in Veerapandi</div>
             </div>
           </div>
         </div>
       </div>
-      <div class="testimonials__badge reveal">
-        <span class="testimonials__badge-text">Rated 5.0 on Google</span>
-        <span class="testimonials__badge-dot"></span>
-        <span class="testimonials__badge-text">Verified Client Reviews</span>
-        <span class="testimonials__badge-dot"></span>
-        <span class="testimonials__badge-text">Chennai&rsquo;s Trusted Interior Studio</span>
+
+      <div class="testimonial-badge reveal">
+        <span class="testimonial-badge__text">✓ 100% Direct Property Access</span>
+        <span class="testimonial-badge__dot"></span>
+        <span class="testimonial-badge__text">✓ Transparent Legal Verification</span>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section class="contact" id="contact">
-      <div class="contact__grid">
-        <div class="reveal">
-          <p class="contact__label">Get in Touch</p>
-          <h2 class="contact__headline">Let&rsquo;s Build Something Remarkable.</h2>
-          <p class="contact__body">Tell us about your space.<br>We&rsquo;ll tell you what&rsquo;s possible.</p>
-          <a
-            href="https://wa.me/919360958882?text=Hi%20Go%20Homes%2C%20I%20found%20your%20website%20and%20I%27m%20interested%20in%20discussing%20an%20interior%20project."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="contact__whatsapp"
-          ><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:8px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Chat on WhatsApp &rarr;</a>
+    <!-- Final CTA Section (Before Footer) -->
+    <section class="section-padding cta-band">
+      <div class="container">
+        <h2 class="section-headline reveal">Ready to Find Your Dream Home?</h2>
+        <p class="section-sub center reveal" style="margin-bottom: 40px;">Browse our current Coimbatore listings or call us directly for scam-free, honest guidance.</p>
+        
+        <div class="reveal" style="display:flex; gap:20px; justify-content:center; align-items:center; flex-wrap:wrap;">
+          <a href="properties.html" class="btn btn--primary">Browse Properties Now</a>
+          <a href="tel:+917904429297" class="btn btn--secondary">Call +91 79044 29297</a>
         </div>
-        <form class="contact__form reveal reveal-delay-1" name="enquiry" autocomplete="off">
-          <div class="form-field">
-            <input type="text" name="name" placeholder="Full Name" required />
-          </div>
-          <div class="form-field">
-            <input type="tel" name="phone" placeholder="Phone Number" required />
-          </div>
-          <div class="form-field">
-            <select name="project_type" required>
-              <option value="" disabled selected>Project Type</option>
-              <option value="residential">Residential</option>
-              <option value="commercial">Commercial</option>
-              <option value="turnkey">Turnkey</option>
-              <option value="other">Other</option>
-            </select>
-          </div>
-          <div class="form-field">
-            <textarea name="message" rows="4" placeholder="Message"></textarea>
-          </div>
-          <button type="submit" class="form__submit">Send Enquiry</button>
-        </form>
       </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-      <div class="footer__main">
+      <div class="container footer__grid">
         <div>
-          <div class="footer__brand-name">GO HOMES</div>
-          <div class="footer__brand-sub">Interior &amp; Construction</div>
-          <p class="footer__tagline">Spaces that speak for you.</p>
+          <a href="index.html" class="footer__brand" aria-label="TempleBliss Properties — home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0.5" y="0.5" width="39" height="39" rx="11" fill="#21402F"/>
+                <rect x="9" y="27" width="22" height="3.4" rx="1.2" fill="#F4F0E7"/>
+                <rect x="11" y="22.4" width="18" height="3.2" rx="1.2" fill="#F4F0E7"/>
+                <rect x="13" y="18" width="14" height="3.1" rx="1.1" fill="#F4F0E7"/>
+                <rect x="15" y="13.7" width="10" height="3" rx="1" fill="#F4F0E7"/>
+                <path d="M20 7.2 L25 13.4 L15 13.4 Z" fill="#F4F0E7"/>
+                <circle cx="20" cy="6" r="1.7" fill="#C2613C"/>
+                <rect x="18" y="27" width="4" height="3.4" rx="1" fill="#21402F"/>
+              </svg>
+            </span>
+            <span class="brand-word">
+              <span class="footer__brand-title">TempleBliss</span>
+              <span class="footer__brand-sub">Properties</span>
+            </span>
+          </a>
+          <p class="footer__tagline">Real estate made simple. Transparent. Scam-proof.</p>
         </div>
-        <div class="footer__center">Chennai, Tamil Nadu, India</div>
-        <div class="footer__social">
-          <a
-            href="https://instagram.com/go_homes_designer"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="footer__social-link"
-            aria-label="Instagram"
-          ><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
-          <a
-            href="https://wa.me/919360958882"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="footer__social-link"
-            aria-label="WhatsApp"
-          ><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        <div>
+          <h4 class="footer__title">Quick Links</h4>
+          <ul class="footer__links">
+            <li class="footer__link"><a href="properties.html">Properties</a></li>
+            <li class="footer__link"><a href="index.html#areas">Areas We Serve</a></li>
+            <li class="footer__link"><a href="index.html#education">Consumer Education</a></li>
+            <li class="footer__link"><a href="about.html">About us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Contact Info</h4>
+          <p class="footer__info" style="margin-bottom: 12px;">
+            Phone: <a href="tel:+917904429297">+91 79044 29297</a><br>
+            Email: <a href="mailto:contact@templeblissproperties.com">contact@templeblissproperties.com</a>
+          </p>
+          <p class="footer__info">
+            Coimbatore, Tamil Nadu<br>
+            Available Mon-Sun, 9 AM - 7 PM
+          </p>
+          <div class="footer__social-wrap">
+            <a href="https://instagram.com/templebliss_properties" target="_blank" rel="noopener noreferrer" class="footer__social-btn">Instagram @templebliss_properties</a>
+          </div>
         </div>
       </div>
       <div class="footer__bottom">
-        <p class="footer__copy">&copy; 2026 Go Homes Interior &amp; Construction. Website by ElevateUX.</p>
+        <p class="footer__copy">&copy; 2026 TempleBliss Properties. Rebranded by ElevateUX. All rights reserved.</p>
       </div>
     </footer>
+
+    <!-- Education Content Modal -->
+    <div id="eduModal" class="custom-modal" role="dialog" aria-modal="true" aria-labelledby="eduModalTitle">
+      <div class="custom-modal__content">
+        <button class="custom-modal__close" onclick="closeEduModal()">&times;</button>
+        <div class="custom-modal__body">
+          <h3 id="eduModalTitle">Scam Prevention Guide</h3>
+          <div id="eduModalContent">
+            <!-- Dynamic Content -->
+          </div>
+        </div>
+      </div>
+    </div>
 
     <script src="assets/main.js" defer></script>
   </body>

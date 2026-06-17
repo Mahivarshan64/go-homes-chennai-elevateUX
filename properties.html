@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Browse verified real estate listings in Jothipuram, Ganapathy, Veerapandi, and Periyanaickenpalayam. Detailed property photos and documentation for every listing." />
+    <title>Verified Properties | TempleBliss Properties</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>" />
+
+    <!-- Sharing metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://templeblissproperties.com/properties.html" />
+    <meta property="og:site_name" content="TempleBliss Properties" />
+    <meta property="og:title" content="Verified Properties | TempleBliss Properties" />
+    <meta property="og:description" content="View verified residential plots, villas, agricultural lands, and rentals with detailed photos and documentation in Coimbatore." />
+    <meta property="og:image" content="assets/premium_villa.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <div class="page-overlay" aria-hidden="true"></div>
+
+    <div class="gradient-bg" aria-hidden="true">
+      <div class="gradient-bg__blob gradient-bg__blob--1"></div>
+      <div class="gradient-bg__blob gradient-bg__blob--2"></div>
+      <div class="gradient-bg__blob gradient-bg__blob--3"></div>
+      <div class="gradient-bg__blob gradient-bg__blob--4"></div>
+      <div class="gradient-bg__blob gradient-bg__blob--5"></div>
+      <div class="gradient-bg__blob gradient-bg__blob--6"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="nav" id="nav">
+      <a href="index.html" class="nav__brand" aria-label="TempleBliss Properties — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0.5" y="0.5" width="39" height="39" rx="11" fill="#21402F"/>
+            <rect x="9" y="27" width="22" height="3.4" rx="1.2" fill="#F4F0E7"/>
+            <rect x="11" y="22.4" width="18" height="3.2" rx="1.2" fill="#F4F0E7"/>
+            <rect x="13" y="18" width="14" height="3.1" rx="1.1" fill="#F4F0E7"/>
+            <rect x="15" y="13.7" width="10" height="3" rx="1" fill="#F4F0E7"/>
+            <path d="M20 7.2 L25 13.4 L15 13.4 Z" fill="#F4F0E7"/>
+            <circle cx="20" cy="6" r="1.7" fill="#C2613C"/>
+            <rect x="18" y="27" width="4" height="3.4" rx="1" fill="#21402F"/>
+          </svg>
+        </span>
+        <span class="brand-word">
+          <span class="nav__brand-title">TempleBliss</span>
+          <span class="nav__brand-sub">Properties</span>
+        </span>
+      </a>
+      <div class="nav__pill">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="properties.html" class="nav__link active">Properties</a>
+        <a href="index.html#areas" class="nav__link">Areas</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="index.html#education" class="nav__link">Education</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <button class="btn btn--primary nav__cta-btn" onclick="location.href='tel:+917904429297'">Call Now</button>
+      <button class="nav__hamburger" id="navHamburger" aria-label="Open menu">&#9776;</button>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="nav__mobile-menu" id="navMobileMenu" role="dialog" aria-modal="true" aria-label="Site navigation">
+      <button class="nav__mobile-close" id="navMobileClose" aria-label="Close menu">&#10005;</button>
+      <a href="index.html" class="nav__mobile-link">Home</a>
+      <a href="properties.html" class="nav__mobile-link active">Properties</a>
+      <a href="index.html#areas" class="nav__mobile-link">Areas</a>
+      <a href="about.html" class="nav__mobile-link">About</a>
+      <a href="index.html#education" class="nav__mobile-link">Education</a>
+      <a href="contact.html" class="nav__mobile-link">Contact</a>
+      <a href="tel:+917904429297" class="nav__mobile-cta">Call Now</a>
+      <span class="nav__mobile-tagline">TempleBliss &middot; Coimbatore</span>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <p class="page-hero__label">Verified Listings</p>
+        <h1 class="page-hero__headline">Browse Coimbatore Listings</h1>
+        <!-- Dynamic active filters tags block -->
+        <div id="activeTagsContainer" class="active-tags" style="display:none;">
+          <span style="font-family:var(--font-sans); font-size:12px; color:var(--text-muted); margin-right:4px;">Filters:</span>
+          <!-- Tags injected by JS -->
+          <button class="clear-filters-btn" id="clearFiltersBtn" style="margin-left:8px; font-family:var(--font-sans); font-size:12px; font-weight:600; color:var(--rose); background:none; border:none; cursor:pointer;">Clear All</button>
+        </div>
+      </div>
+      <span class="page-hero__watermark" aria-hidden="true">PROPERTIES</span>
+    </section>
+
+    <!-- Properties Main Layout Section -->
+    <section class="section-padding bg-cream" style="padding-top: 80px;">
+      <div class="container listings-layout">
+        <!-- Sidebar Filters -->
+        <aside class="filter-sidebar">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px;">
+            <h3 style="font-family:var(--font-sans); font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:var(--text);">Filter Options</h3>
+            <button class="clear-filters-btn" id="sidebarClearBtn" style="font-size:11px; font-weight:600; background:none; border:none; cursor:pointer;">Reset Filters</button>
+          </div>
+
+          <!-- Location Filter -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">Location</h4>
+            <label class="custom-checkbox">
+              <input type="checkbox" name="location" value="Jothipuram" />
+              <span class="checkbox-box"></span>
+              <span>Jothipuram</span>
+            </label>
+            <label class="custom-checkbox">
+              <input type="checkbox" name="location" value="Ganapathy" />
+              <span class="checkbox-box"></span>
+              <span>Ganapathy</span>
+            </label>
+            <label class="custom-checkbox">
+              <input type="checkbox" name="location" value="Veerapandi" />
+              <span class="checkbox-box"></span>
+              <span>Veerapandi Pirivu</span>
+            </label>
+            <label class="custom-checkbox">
+              <input type="checkbox" name="location" value="Periyanaickenpalayam" />
+              <span class="checkbox-box"></span>
+              <span>Periyanaickenpalayam</span>
+            </label>
+          </div>
+
+          <!-- Property Type Filter -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">Property Type</h4>
+            <label class="custom-checkbox">
+              <input type="checkbox" name="type" value="1bhk" />
+              <span class="checkbox-box"></span>
+              <span>1BHK Homes</span>
+            </label>
+            <label class="custom-checkbox">
+              <input type="checkbox" name="type" value="2bhk_3bhk" />
+              <span class="checkbox-box"></span>
+              <span>2BHK &amp; 3BHK Homes</span>
+            </label>
+            <label class="custom-checkbox">
+              <input type="checkbox" name="type" value="plot" />
+              <span class="checkbox-box"></span>
+              <span>Residential Plots</span>
+            </label>
+            <label class="custom-checkbox">
+              <input type="checkbox" name="type" value="agricultural" />
+              <span class="checkbox-box"></span>
+              <span>Agricultural Land</span>
+            </label>
+            <label class="custom-checkbox">
+              <input type="checkbox" name="type" value="rental" />
+              <span class="checkbox-box"></span>
+              <span>Rental Properties</span>
+            </label>
+            <label class="custom-checkbox">
+              <input type="checkbox" name="type" value="commercial" />
+              <span class="checkbox-box"></span>
+              <span>Commercial Spaces</span>
+            </label>
+          </div>
+
+          <!-- Price Range Filter -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">Max Price</h4>
+            <select name="priceRange" class="form-select" id="priceRangeSelect" style="padding: 10px 12px; font-size: 13px;">
+              <option value="any">Any Budget</option>
+              <option value="25">Under ₹25 Lakhs</option>
+              <option value="50">Under ₹50 Lakhs</option>
+              <option value="75">Under ₹75 Lakhs</option>
+              <option value="100">Under ₹1 Crore</option>
+            </select>
+          </div>
+
+          <!-- Status Filter -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">Status</h4>
+            <label class="custom-checkbox">
+              <input type="checkbox" name="status" value="ready" />
+              <span class="checkbox-box"></span>
+              <span>Ready to Move / Build</span>
+            </label>
+            <label class="custom-checkbox">
+              <input type="checkbox" name="status" value="upcoming" />
+              <span class="checkbox-box"></span>
+              <span>Upcoming Project</span>
+            </label>
+          </div>
+        </aside>
+
+        <!-- Main Property Listings Grid -->
+        <main>
+          <!-- Empty Results Message -->
+          <div id="noResults" style="display:none; text-align:center; padding:60px 20px; background:#FFFFFF; border:1px solid var(--border); border-radius:8px;">
+            <span style="font-size:48px; color:var(--text-muted);">🔍</span>
+            <h3 style="font-family:var(--font-serif); font-size:26px; font-weight:500; margin-top:20px; color:var(--text);">No Listings Found</h3>
+            <p style="font-family:var(--font-sans); font-size:14px; color:var(--text-muted); margin-top:8px;">Try adjusting your location, budget, or property type filters.</p>
+          </div>
+
+          <div class="grid-2" id="propertiesGrid" style="align-items: stretch; gap: 24px;">
+            <!-- Property 1 -->
+            <div class="property-card" data-location="Jothipuram" data-type="2bhk_3bhk" data-price="45" data-status="ready">
+              <div class="property-card__media">
+                <img src="assets/premium_villa.png" alt="Premium Residential Villa Jothipuram" class="property-card__img" loading="lazy" />
+              </div>
+              <div class="property-card__content">
+                <div class="property-card__badge-row">
+                  <span class="badge badge--villa">Villa</span>
+                </div>
+                <h3 class="property-card__title">Premium Residential Villa</h3>
+                <div class="property-card__location">Jothipuram, Coimbatore</div>
+                <div class="property-card__price">₹45 Lakhs</div>
+                <div class="property-card__specs">
+                  <span>2 BHK</span>
+                  <span>1100 sqft</span>
+                  <span>Ready to move</span>
+                </div>
+                <a href="contact.html?property=Premium%20Residential%20Villa&type=2bhk_3bhk&location=jothipuram" class="property-card__link">Learn More <span>&rarr;</span></a>
+              </div>
+            </div>
+
+            <!-- Property 2 -->
+            <div class="property-card" data-location="Veerapandi" data-type="2bhk_3bhk" data-price="65" data-status="ready">
+              <div class="property-card__media">
+                <img src="assets/modern_home.png" alt="Modern Family Home Veerapandi" class="property-card__img" loading="lazy" />
+              </div>
+              <div class="property-card__content">
+                <div class="property-card__badge-row">
+                  <span class="badge badge--home">Home</span>
+                </div>
+                <h3 class="property-card__title">Modern Family Home</h3>
+                <div class="property-card__location">Veerapandi Pirivu, Coimbatore</div>
+                <div class="property-card__price">₹65 Lakhs</div>
+                <div class="property-card__specs">
+                  <span>3 BHK</span>
+                  <span>1600 sqft</span>
+                  <span>Ready to move</span>
+                </div>
+                <a href="contact.html?property=Modern%20Family%20Home&type=2bhk_3bhk&location=veerapandi" class="property-card__link">Learn More <span>&rarr;</span></a>
+              </div>
+            </div>
+
+            <!-- Property 3 -->
+            <div class="property-card" data-location="Ganapathy" data-type="plot" data-price="28" data-status="ready">
+              <div class="property-card__media">
+                <img src="assets/residential_plot.png" alt="Approved Residential Plot Ganapathy" class="property-card__img" loading="lazy" />
+              </div>
+              <div class="property-card__content">
+                <div class="property-card__badge-row">
+                  <span class="badge badge--plot">Plot</span>
+                </div>
+                <h3 class="property-card__title">Approved Residential Plot</h3>
+                <div class="property-card__location">Ganapathy, Coimbatore</div>
+                <div class="property-card__price">₹28 Lakhs</div>
+                <div class="property-card__specs">
+                  <span>Layout Plot</span>
+                  <span>1500 sqft</span>
+                  <span>Ready to build</span>
+                </div>
+                <a href="contact.html?property=Approved%20Residential%20Plot&type=plot&location=ganapathy" class="property-card__link">Learn More <span>&rarr;</span></a>
+              </div>
+            </div>
+
+            <!-- Property 4 -->
+            <div class="property-card" data-location="Periyanaickenpalayam" data-type="commercial" data-price="120" data-status="ready">
+              <div class="property-card__media">
+                <img src="assets/commercial_showroom.png" alt="Prime Commercial Showroom Periyanaickenpalayam" class="property-card__img" loading="lazy" />
+              </div>
+              <div class="property-card__content">
+                <div class="property-card__badge-row">
+                  <span class="badge badge--commercial">Commercial</span>
+                </div>
+                <h3 class="property-card__title">Prime Commercial Showroom</h3>
+                <div class="property-card__location">Periyanaickenpalayam, Coimbatore</div>
+                <div class="property-card__price">₹1.2 Crores</div>
+                <div class="property-card__specs">
+                  <span>Showroom/Office</span>
+                  <span>2400 sqft</span>
+                  <span>Ready to occupy</span>
+                </div>
+                <a href="contact.html?property=Prime%20Commercial%20Showroom&type=commercial&location=periyanaickenpalayam" class="property-card__link">Learn More <span>&rarr;</span></a>
+              </div>
+            </div>
+
+            <!-- Property 5 -->
+            <div class="property-card" data-location="Veerapandi" data-type="agricultural" data-price="55" data-status="ready">
+              <div class="property-card__media">
+                <img src="assets/coconut_farm.png" alt="Agricultural Coconut Farm Veerapandi" class="property-card__img" loading="lazy" />
+              </div>
+              <div class="property-card__content">
+                <div class="property-card__badge-row">
+                  <span class="badge badge--agricultural">Agricultural</span>
+                </div>
+                <h3 class="property-card__title">Agricultural Coconut Farm</h3>
+                <div class="property-card__location">Veerapandi Pirivu, Coimbatore</div>
+                <div class="property-card__price">₹55 Lakhs</div>
+                <div class="property-card__specs">
+                  <span>Farm Land</span>
+                  <span>1 Acre</span>
+                  <span>Water rights EC clear</span>
+                </div>
+                <a href="contact.html?property=Agricultural%20Coconut%20Farm&type=agricultural&location=veerapandi" class="property-card__link">Learn More <span>&rarr;</span></a>
+              </div>
+            </div>
+
+            <!-- Property 6 -->
+            <div class="property-card" data-location="Ganapathy" data-type="1bhk" data-price="22" data-status="ready">
+              <div class="property-card__media">
+                <img src="assets/cozy_1bhk.png" alt="Cozy 1BHK Apartment Ganapathy" class="property-card__img" loading="lazy" />
+              </div>
+              <div class="property-card__content">
+                <div class="property-card__badge-row">
+                  <span class="badge badge--home">1BHK</span>
+                </div>
+                <h3 class="property-card__title">Cozy 1BHK Apartment</h3>
+                <div class="property-card__location">Ganapathy, Coimbatore</div>
+                <div class="property-card__price">₹22 Lakhs</div>
+                <div class="property-card__specs">
+                  <span>1 BHK</span>
+                  <span>620 sqft</span>
+                  <span>Ready to move</span>
+                </div>
+                <a href="contact.html?property=Cozy%201BHK%20Apartment&type=1bhk&location=ganapathy" class="property-card__link">Learn More <span>&rarr;</span></a>
+              </div>
+            </div>
+
+            <!-- Property 7 -->
+            <div class="property-card" data-location="Jothipuram" data-type="2bhk_3bhk" data-price="38" data-status="upcoming">
+              <div class="property-card__media">
+                <img src="assets/gated_apartment.png" alt="Gated Community Apartment Jothipuram" class="property-card__img" loading="lazy" />
+              </div>
+              <div class="property-card__content">
+                <div class="property-card__badge-row">
+                  <span class="badge badge--home">2BHK</span>
+                </div>
+                <h3 class="property-card__title">Gated Community Apartment</h3>
+                <div class="property-card__location">Jothipuram, Coimbatore</div>
+                <div class="property-card__price">₹38 Lakhs</div>
+                <div class="property-card__specs">
+                  <span>2 BHK</span>
+                  <span>950 sqft</span>
+                  <span>Under construction</span>
+                </div>
+                <a href="contact.html?property=Gated%20Community%20Apartment&type=2bhk_3bhk&location=jothipuram" class="property-card__link">Learn More <span>&rarr;</span></a>
+              </div>
+            </div>
+
+            <!-- Property 8 -->
+            <div class="property-card" data-location="Periyanaickenpalayam" data-type="rental" data-price="12" data-status="ready">
+              <div class="property-card__media">
+                <img src="assets/spacious_rental.png" alt="Spacious 2BHK Rental Periyanaickenpalayam" class="property-card__img" loading="lazy" />
+              </div>
+              <div class="property-card__content">
+                <div class="property-card__badge-row">
+                  <span class="badge badge--rental">Rental</span>
+                </div>
+                <h3 class="property-card__title">Spacious 2BHK Rental</h3>
+                <div class="property-card__location">Periyanaickenpalayam, Coimbatore</div>
+                <div class="property-card__price">₹12,000 / month</div>
+                <div class="property-card__specs">
+                  <span>2 BHK</span>
+                  <span>1050 sqft</span>
+                  <span>Family only</span>
+                </div>
+                <a href="contact.html?property=Spacious%202BHK%20Rental&type=rental&location=periyanaickenpalayam" class="property-card__link">Learn More <span>&rarr;</span></a>
+              </div>
+            </div>
+
+            <!-- Property 9 -->
+            <div class="property-card" data-location="Ganapathy" data-type="plot" data-price="18" data-status="upcoming">
+              <div class="property-card__media">
+                <img src="assets/gated_layout_plots.png" alt="Gated Layout Plots Ganapathy" class="property-card__img" loading="lazy" />
+              </div>
+              <div class="property-card__content">
+                <div class="property-card__badge-row">
+                  <span class="badge badge--plot">Plot</span>
+                </div>
+                <h3 class="property-card__title">Gated Layout Plots</h3>
+                <div class="property-card__location">Ganapathy, Coimbatore</div>
+                <div class="property-card__price">₹18 Lakhs</div>
+                <div class="property-card__specs">
+                  <span>Plot Layout</span>
+                  <span>1200 sqft</span>
+                  <span>Upcoming layout</span>
+                </div>
+                <a href="contact.html?property=Gated%20Layout%20Plots&type=plot&location=ganapathy" class="property-card__link">Learn More <span>&rarr;</span></a>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <a href="index.html" class="footer__brand" aria-label="TempleBliss Properties — home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0.5" y="0.5" width="39" height="39" rx="11" fill="#21402F"/>
+                <rect x="9" y="27" width="22" height="3.4" rx="1.2" fill="#F4F0E7"/>
+                <rect x="11" y="22.4" width="18" height="3.2" rx="1.2" fill="#F4F0E7"/>
+                <rect x="13" y="18" width="14" height="3.1" rx="1.1" fill="#F4F0E7"/>
+                <rect x="15" y="13.7" width="10" height="3" rx="1" fill="#F4F0E7"/>
+                <path d="M20 7.2 L25 13.4 L15 13.4 Z" fill="#F4F0E7"/>
+                <circle cx="20" cy="6" r="1.7" fill="#C2613C"/>
+                <rect x="18" y="27" width="4" height="3.4" rx="1" fill="#21402F"/>
+              </svg>
+            </span>
+            <span class="brand-word">
+              <span class="footer__brand-title">TempleBliss</span>
+              <span class="footer__brand-sub">Properties</span>
+            </span>
+          </a>
+          <p class="footer__tagline">Real estate made simple. Transparent. Scam-proof.</p>
+        </div>
+        <div>
+          <h4 class="footer__title">Quick Links</h4>
+          <ul class="footer__links">
+            <li class="footer__link"><a href="properties.html">Properties</a></li>
+            <li class="footer__link"><a href="index.html#areas">Areas We Serve</a></li>
+            <li class="footer__link"><a href="index.html#education">Consumer Education</a></li>
+            <li class="footer__link"><a href="about.html">About us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Contact Info</h4>
+          <p class="footer__info" style="margin-bottom: 12px;">
+            Phone: <a href="tel:+917904429297">+91 79044 29297</a><br>
+            Email: <a href="mailto:contact@templeblissproperties.com">contact@templeblissproperties.com</a>
+          </p>
+          <p class="footer__info">
+            Coimbatore, Tamil Nadu<br>
+            Available Mon-Sun, 9 AM - 7 PM
+          </p>
+          <div class="footer__social-wrap">
+            <a href="https://instagram.com/templebliss_properties" target="_blank" rel="noopener noreferrer" class="footer__social-btn">Instagram @templebliss_properties</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 TempleBliss Properties. Rebranded by ElevateUX. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="assets/main.js" defer></script>
+  </body>
+</html>
